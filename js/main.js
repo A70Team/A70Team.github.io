@@ -1,97 +1,49 @@
 /**
- * ColorOS 16.1 for Galaxy A70 (OnePlus 13 Port)
+ * ColorOS For The Galaxy A70 (OnePlus 13 Port)
  * Main Interactive Script
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  initBouncyBadge();
-  initMockupClock();
-  initShowcaseTabs();
+  initBouncyPhone();
   initDownloadModal();
   initChecksumCopy();
   initFaqAccordion();
-  initMockupParallax();
-  initAquaCapsule();
+  initPhoneParallax();
 });
 
 /**
- * 1. Bouncy "A70" Hero Badge Pop-up
- * Pops up energetically on load with spring physics, and allows users to re-trigger.
+ * 1. Bouncy Phone Image (Spring animation from bottom)
+ * Pops up from the bottom when user opens the site, and can be re-triggered.
  */
-function initBouncyBadge() {
-  const badge = document.getElementById('bouncyBadge');
+function initBouncyPhone() {
+  const phoneWrapper = document.getElementById('phoneWrapper');
   const replayBtn = document.getElementById('replayBounceBtn');
 
-  if (!badge) return;
+  if (!phoneWrapper) return;
 
-  function triggerBounce() {
-    badge.classList.remove('is-bouncing');
+  function triggerPhoneBounce() {
+    phoneWrapper.classList.remove('is-bouncing');
     // Force DOM reflow to restart CSS animation
-    void badge.offsetWidth;
-    badge.classList.add('is-bouncing');
-    showToast('🚀 Galaxy A70 Edition — Re-bounced!');
+    void phoneWrapper.offsetWidth;
+    phoneWrapper.classList.add('is-bouncing');
+    showToast('🚀 Galaxy A70 (a70q) Bounced!');
   }
 
-  badge.addEventListener('click', (e) => {
-    // If clicked on the replay icon or badge itself
-    triggerBounce();
+  phoneWrapper.addEventListener('click', (e) => {
+    // If clicked on replay button or anywhere on phone image
+    triggerPhoneBounce();
   });
 
   if (replayBtn) {
     replayBtn.addEventListener('click', (e) => {
       e.stopPropagation();
-      triggerBounce();
+      triggerPhoneBounce();
     });
   }
 }
 
 /**
- * 2. Live Mockup Clock (Updates real time)
- */
-function initMockupClock() {
-  const screenTime = document.getElementById('screenTime');
-  const bigHour = document.querySelector('.big-hour');
-  const bigMin = document.querySelector('.big-min');
-
-  function updateClock() {
-    const now = new Date();
-    const hours = String(now.getHours()).padStart(2, '0');
-    const minutes = String(now.getMinutes()).padStart(2, '0');
-
-    if (screenTime) screenTime.textContent = `${hours}:${minutes}`;
-    if (bigHour) bigHour.textContent = hours;
-    if (bigMin) bigMin.textContent = minutes;
-  }
-
-  updateClock();
-  setInterval(updateClock, 10000);
-}
-
-/**
- * 3. Showcase Tabs Switcher
- */
-function initShowcaseTabs() {
-  const tabs = document.querySelectorAll('.showcase-tab');
-  const panes = document.querySelectorAll('.tab-pane');
-
-  tabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      const targetId = tab.dataset.tab;
-
-      tabs.forEach(t => t.classList.remove('active'));
-      panes.forEach(p => p.classList.remove('active'));
-
-      tab.classList.add('active');
-      const targetPane = document.getElementById(`pane-${targetId}`);
-      if (targetPane) {
-        targetPane.classList.add('active');
-      }
-    });
-  });
-}
-
-/**
- * 4. Download Modal & Mirror Actions
+ * 2. Download Modal & Mirror Actions
  */
 function initDownloadModal() {
   const modal = document.getElementById('downloadModal');
@@ -140,9 +92,9 @@ window.triggerDummyDownload = function(mirrorName) {
   showToast(`🔗 Connecting to ${mirrorName}...`);
 
   setTimeout(() => {
-    showToast(`⚡ Download starting: ColorOS_16.1_OnePlus13_a70q.zip (3.24 GB)`);
+    showToast(`⚡ Download started: ColorOS_16.1_OnePlus13_a70q.zip (3.24 GB)`);
 
-    // Create a dummy download file prompt (text readme / release notes blob)
+    // Create a dummy download file prompt (release notes)
     try {
       const dummyContent = `ColorOS 16.1 for Samsung Galaxy A70 (a70q)
 Based on OnePlus 13 Port
@@ -150,11 +102,12 @@ Build: v16.1.0-alpha (2026.11)
 MD5 / SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
 
 Thank you for downloading from ${mirrorName}!
+
 Flashing Guide:
-1. Boot into TWRP / OrangeFox
-2. Wipe Dalvik, System, Vendor, Data
-3. Flash the ROM zip
-4. Reboot & Enjoy ColorOS 16.1!`;
+1. Boot into TWRP / OrangeFox Recovery
+2. Wipe Dalvik Cache, System, Vendor, Data
+3. Flash ColorOS_16.1_OnePlus13_a70q.zip
+4. Reboot & Welcome to ColorOS!`;
 
       const blob = new Blob([dummyContent], { type: 'text/plain' });
       const url = window.URL.createObjectURL(blob);
@@ -172,7 +125,7 @@ Flashing Guide:
 };
 
 /**
- * 5. Checksum Copy to Clipboard
+ * 3. Checksum Copy to Clipboard
  */
 function initChecksumCopy() {
   const copyBtn = document.getElementById('copyChecksumBtn');
@@ -187,7 +140,6 @@ function initChecksumCopy() {
       if (navigator.clipboard && navigator.clipboard.writeText) {
         await navigator.clipboard.writeText(textToCopy);
       } else {
-        // Fallback
         const textarea = document.createElement('textarea');
         textarea.value = textToCopy;
         document.body.appendChild(textarea);
@@ -209,7 +161,7 @@ function initChecksumCopy() {
 }
 
 /**
- * 6. FAQ Accordion Toggle
+ * 4. FAQ Accordion Toggle
  */
 function initFaqAccordion() {
   const items = document.querySelectorAll('.faq-item');
@@ -233,56 +185,27 @@ function initFaqAccordion() {
 }
 
 /**
- * 7. Subtle 3D Mockup Parallax on Mouse Move
+ * 5. 3D Tilt Parallax on Mouse Move
  */
-function initMockupParallax() {
+function initPhoneParallax() {
   const stage = document.querySelector('.phone-stage');
-  const mockup = document.getElementById('phoneMockup');
+  const wrapper = document.getElementById('phoneWrapper');
 
-  if (!stage || !mockup || window.innerWidth < 1024) return;
+  if (!stage || !wrapper || window.innerWidth < 1024) return;
 
   stage.addEventListener('mousemove', (e) => {
     const rect = stage.getBoundingClientRect();
     const x = e.clientX - rect.left - rect.width / 2;
     const y = e.clientY - rect.top - rect.height / 2;
 
-    const rotX = -(y / rect.height) * 16;
-    const rotY = (x / rect.width) * 16;
+    const rotX = -(y / rect.height) * 14;
+    const rotY = (x / rect.width) * 14;
 
-    mockup.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg) scale(1.02)`;
+    wrapper.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg) scale(1.03)`;
   });
 
   stage.addEventListener('mouseleave', () => {
-    mockup.style.transform = '';
-  });
-}
-
-/**
- * 8. Interactive Aqua Capsule (Dynamic Island)
- */
-function initAquaCapsule() {
-  const capsule = document.getElementById('aquaCapsule');
-  if (!capsule) return;
-
-  const messages = [
-    'ColorOS 16.1 • Live',
-    'Now Playing: OnePlus Symphony',
-    'Trinity Engine: 60 FPS Locked',
-    'SuperVOOC 25W Fast Charge'
-  ];
-  let msgIdx = 0;
-
-  capsule.addEventListener('click', () => {
-    msgIdx = (msgIdx + 1) % messages.length;
-    const textEl = capsule.querySelector('.capsule-text');
-    if (textEl) {
-      textEl.style.opacity = '0';
-      setTimeout(() => {
-        textEl.textContent = messages[msgIdx];
-        textEl.style.opacity = '1';
-      }, 150);
-    }
-    showToast(`🌊 Aqua Dynamics: ${messages[msgIdx]}`);
+    wrapper.style.transform = '';
   });
 }
 
