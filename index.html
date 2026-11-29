@@ -1,10 +1,791 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My Site</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ColorOS 16.1 for Galaxy A70 | Powered by OnePlus 13 Port</title>
+  <meta name="description" content="Experience ColorOS 16.1 based on OnePlus 13, meticulously ported and optimized for the Samsung Galaxy A70 (a70q). Aquamorphic design, Trinity Engine, and ultra-smooth performance.">
+  <meta name="keywords" content="Galaxy A70, Samsung A70, ColorOS 16.1, OnePlus 13 Port, Custom ROM, Android, A70 Team, OxygenOS">
+  <meta name="author" content="A70 Team">
+  <meta property="og:title" content="ColorOS 16.1 for Galaxy A70">
+  <meta property="og:description" content="Flagship OnePlus 13 experience meets Samsung Galaxy A70. Download ColorOS 16.1 custom ROM today.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <p>This is my free website.</p>
+  <!-- Ambient background glow elements -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+  <div class="grid-overlay"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-badge">A70</span>
+        <span class="brand-text">Color<span>OS</span> <small>16.1</small></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#showcase">Preview</a>
+        <a href="#status">Status</a>
+        <a href="#installation">Install Guide</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#download" class="nav-btn-download">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Get ROM</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero-layout">
+      <div class="hero-content">
+        <!-- Floating Version Pill -->
+        <div class="version-tag animate-fade-in">
+          <span class="pulse-dot"></span>
+          <span class="tag-title">ONEPLUS 13 BASE PORT</span>
+          <span class="tag-sep">•</span>
+          <span class="tag-meta">ColorOS 16.1</span>
+        </div>
+
+        <!-- Bouncy A70 Hero Title Block -->
+        <div class="hero-bouncy-wrapper">
+          <div class="bouncy-badge" id="bouncyBadge" title="Click to bounce again!">
+            <span class="glow-ring"></span>
+            <span class="badge-accent">GALAXY</span>
+            <span class="badge-number">A70</span>
+            <span class="badge-edition">EDITION</span>
+            <button class="replay-bounce-btn" id="replayBounceBtn" aria-label="Replay bounce animation">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.19"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <h1 class="hero-title">
+          Flagship Fluidity.<br>
+          <span class="gradient-text">Reborn on Galaxy A70.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Experience the lightning-fast <strong>ColorOS 16.1</strong> port extracted from the flagship <strong>OnePlus 13</strong>, re-engineered and finely tuned for Samsung Galaxy A70’s Super AMOLED display and Snapdragon silicon.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero-cta-group">
+          <button class="btn-primary" id="mainDownloadBtn">
+            <span class="btn-shimmer"></span>
+            <div class="btn-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </div>
+            <div class="btn-label-group">
+              <span class="btn-main-text">Download ColorOS 16.1</span>
+              <span class="btn-sub-text">Build v16.1.0-alpha • 3.2 GB • Free</span>
+            </div>
+          </button>
+
+          <a href="#installation" class="btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+            <span>Flashing Guide</span>
+          </a>
+        </div>
+
+        <!-- Quick Specs Badges -->
+        <div class="specs-ribbon">
+          <div class="spec-item">
+            <span class="spec-label">Base Device</span>
+            <span class="spec-val">OnePlus 13</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">Target</span>
+            <span class="spec-val">Galaxy A70 (a70q)</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">Android Ver</span>
+            <span class="spec-val">Android 15 Base</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">Status</span>
+            <span class="spec-val highlight-green">Daily Driver Ready</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phone Showcase Interactive Mockup -->
+      <div class="hero-visual">
+        <div class="phone-stage">
+          <div class="phone-glow"></div>
+          <div class="phone-mockup" id="phoneMockup">
+            <!-- Camera punch hole / notch -->
+            <div class="phone-notch">
+              <div class="notch-lens"></div>
+              <!-- Aqua Dynamics Capsule (Dynamic Island) -->
+              <div class="aqua-capsule" id="aquaCapsule">
+                <div class="capsule-icon">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                </div>
+                <div class="capsule-wave">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="capsule-text">ColorOS 16.1 • Live</span>
+              </div>
+            </div>
+
+            <!-- Screen Content -->
+            <div class="phone-screen">
+              <div class="status-bar">
+                <span class="status-time" id="screenTime">09:41</span>
+                <div class="status-icons">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18 20V10M12 20V4M6 20v-4"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="7" width="16" height="10" rx="2" ry="2"/><line x1="20" y1="11" x2="20" y2="13"/></svg>
+                </div>
+              </div>
+
+              <div class="lockscreen-clock">
+                <div class="big-hour">09</div>
+                <div class="big-min">41</div>
+                <div class="clock-date">Sunday, November 29 • 24°C Sunny</div>
+              </div>
+
+              <!-- Interactive Floating Widgets -->
+              <div class="phone-widgets">
+                <div class="widget-card trine-card">
+                  <div class="widget-icon">⚡</div>
+                  <div class="widget-info">
+                    <div class="widget-title">Trinity Engine</div>
+                    <div class="widget-desc">Ultra Smooth 60 FPS • Snapdragon 675</div>
+                  </div>
+                  <div class="widget-pill">Active</div>
+                </div>
+
+                <div class="widget-card aqua-card">
+                  <div class="widget-icon">🌊</div>
+                  <div class="widget-info">
+                    <div class="widget-title">Aqua Dynamics 2.0</div>
+                    <div class="widget-desc">OnePlus 13 Fluid Cloud System</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="phone-bottom-nav">
+                <div class="phone-quick-btn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                </div>
+                <div class="home-indicator"></div>
+                <div class="phone-quick-btn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19 4h-3.5l-1-2h-5l-1 2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Decorative floating tags around phone -->
+          <div class="floating-chip chip-top">
+            <span class="chip-dot"></span>
+            OnePlus 13 UI Port
+          </div>
+          <div class="floating-chip chip-bottom">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00f2fe" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            VoLTE & In-Display FP OK
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Grid Section -->
+  <section class="section features-section" id="features">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">ENGINEERED FOR EXCELLENCE</span>
+        <h2 class="section-title">What Makes ColorOS 16.1 Unique</h2>
+        <p class="section-desc">Taking the finest software craftsmanship from the OnePlus 13 and tailoring every driver and shader for the Galaxy A70 hardware.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon icon-cyan">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          </div>
+          <h3>Aquamorphic Fluid Design</h3>
+          <p>Inspired by water physics, dynamic transitions, soft lighting curves, and nature-based soundscapes ported directly from the OnePlus 13 flagship build.</p>
+          <div class="feature-highlight">Silky 60Hz Curve Compensation</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-red">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>Trinity Performance Engine</h3>
+          <p>Deep CPU & RAM Vita enhancements specifically calibrated for Qualcomm Snapdragon 675. Eliminates micro-stutters and maximizes cache throughput.</p>
+          <div class="feature-highlight">Zero Frame Drop Tuning</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-blue">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          </div>
+          <h3>Aqua Dynamics & Capsule</h3>
+          <p>Contextual status bubble around the front camera providing live updates for music, timers, food delivery, and charging without interrupting your app.</p>
+          <div class="feature-highlight">Dynamic Island Experience</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-green">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <h3>25W Super Fast Charging</h3>
+          <p>Samsung's proprietary 25W USB Power Delivery charging protocol is preserved with OnePlus 13’s smart battery health monitoring algorithms.</p>
+          <div class="feature-highlight">Full 4500mAh Endurance</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-purple">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+          </div>
+          <h3>Hasselblad Color Science</h3>
+          <p>Ported Hasselblad color profiles and camera UI ported for the Galaxy A70 32MP primary sensor, ultra-wide lens, and depth module.</p>
+          <div class="feature-highlight">Natural Skin Tones & Pro Mode</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-yellow">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Knox-Free & Play Integrity Ready</h3>
+          <p>Free from Samsung bloatware and Knox locks. Ships with seamless SafetyNet/Play Integrity fix pre-applied so banking and streaming apps just work.</p>
+          <div class="feature-highlight">Google Pay & Banking Compatible</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive ROM Showcase Tabs -->
+  <section class="section showcase-section" id="showcase">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">UI TOUR</span>
+        <h2 class="section-title">OnePlus 13 System Experience</h2>
+        <p class="section-desc">Click below to see how each subsystem of ColorOS 16.1 runs on the Galaxy A70.</p>
+      </div>
+
+      <div class="showcase-box">
+        <div class="showcase-tabs">
+          <button class="showcase-tab active" data-tab="shelf">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            <span>OnePlus Shelf</span>
+          </button>
+          <button class="showcase-tab" data-tab="camera">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19 4h-3.5l-1-2h-5l-1 2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/></svg>
+            <span>Hasselblad Camera</span>
+          </button>
+          <button class="showcase-tab" data-tab="aod">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>AMOLED Always-On</span>
+          </button>
+          <button class="showcase-tab" data-tab="gaming">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 3 18 3 22 9 12 22 2 9 6 3"/></svg>
+            <span>HyperBoost Gaming</span>
+          </button>
+        </div>
+
+        <div class="showcase-content">
+          <!-- Tab 1: Shelf -->
+          <div class="tab-pane active" id="pane-shelf">
+            <div class="pane-grid">
+              <div class="pane-info">
+                <h3>Smart OnePlus Shelf & Dynamic Cards</h3>
+                <p>Swipe down anywhere from the home screen to access the redesigned OnePlus Shelf. Packed with live weather cards, step tracking, quick notes, and recent Spotify playback.</p>
+                <ul class="pane-list">
+                  <li><strong>Fluid Cloud integration:</strong> pin active sports scores and ride updates.</li>
+                  <li><strong>Custom layout:</strong> resize cards and customize accent widgets.</li>
+                  <li><strong>Zero bloat:</strong> instant response without background drain.</li>
+                </ul>
+              </div>
+              <div class="pane-card-preview">
+                <div class="preview-card-item">
+                  <div class="pci-header"><span class="pci-dot red"></span> Weather • OnePlus Service</div>
+                  <div class="pci-body">24°C • Mostly Clear • High 27° / Low 19°</div>
+                </div>
+                <div class="preview-card-item">
+                  <div class="pci-header"><span class="pci-dot cyan"></span> Step Tracker</div>
+                  <div class="pci-body">8,420 / 10,000 steps • 420 kcal burned</div>
+                </div>
+                <div class="preview-card-item">
+                  <div class="pci-header"><span class="pci-dot green"></span> RAM Vita Optimization</div>
+                  <div class="pci-body">Available 4.8 GB / 6 GB (LPDDR4X) • 8 apps alive</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Camera -->
+          <div class="tab-pane" id="pane-camera">
+            <div class="pane-grid">
+              <div class="pane-info">
+                <h3>OnePlus 13 Camera Engine on 32MP Sensor</h3>
+                <p>We bridged Samsung's ISOCELL Bright GD1 sensor with OnePlus 13's image processing pipeline for natural bokeh, superior HDR, and fast shutter response.</p>
+                <ul class="pane-list">
+                  <li><strong>Hasselblad Master Filters:</strong> Emerald, Radiance, and Serenity filters.</li>
+                  <li><strong>Full 4K Video:</strong> stable electronic stabilization enabled.</li>
+                  <li><strong>Ultrawide Lens Support:</strong> 8MP sensor works with lens distortion correction.</li>
+                </ul>
+              </div>
+              <div class="pane-card-preview">
+                <div class="cam-lens-box">
+                  <div class="cam-target">
+                    <div class="cam-bracket tl"></div>
+                    <div class="cam-bracket tr"></div>
+                    <div class="cam-bracket bl"></div>
+                    <div class="cam-bracket br"></div>
+                    <div class="cam-center-dot"></div>
+                    <span class="cam-text">HASSELBLAD PRO • 32MP HDR</span>
+                  </div>
+                  <div class="cam-modes-bar">
+                    <span>NIGHT</span>
+                    <span>PORTRAIT</span>
+                    <span class="active">PHOTO</span>
+                    <span>VIDEO</span>
+                    <span>PRO</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: AOD -->
+          <div class="tab-pane" id="pane-aod">
+            <div class="pane-grid">
+              <div class="pane-info">
+                <h3>Homeland & Bitmoji Always-On Display</h3>
+                <p>Galaxy A70’s 6.7" Super AMOLED panel comes alive with ColorOS 16.1 signature AOD styles, Insight clock showing screen unlocks, and Spotify live mini-player.</p>
+                <ul class="pane-list">
+                  <li><strong>Pixel-shifting burn-in protection:</strong> gentle drift every 60 seconds.</li>
+                  <li><strong>In-display optical fingerprint:</strong> matched visual animation and haptic pulse.</li>
+                  <li><strong>Power efficient:</strong> draws less than 0.8% battery per hour.</li>
+                </ul>
+              </div>
+              <div class="pane-card-preview aod-preview-box">
+                <div class="aod-display">
+                  <div class="aod-time">09:41</div>
+                  <div class="aod-sub">Sun, Nov 29 • 🔋 88%</div>
+                  <div class="aod-icons-row">
+                    <span>💬</span><span>✉️</span><span>🎵</span>
+                  </div>
+                  <div class="aod-fp-sensor">
+                    <div class="fp-pulse"></div>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00f2fe" stroke-width="1.8"><path d="M12 11c-1.5 0-2.5 1-2.5 2.5 0 2 2.5 4 2.5 5.5"/><path d="M8 12c0-2.2 1.8-4 4-4s4 1.8 4 4c0 3-3 5.5-3 8"/><path d="M5 11c0-3.9 3.1-7 7-7s7 3.1 7 7c0 4.5-3.5 7.5-4.5 10.5"/></svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4: Gaming -->
+          <div class="tab-pane" id="pane-gaming">
+            <div class="pane-grid">
+              <div class="pane-info">
+                <h3>HyperBoost Gaming Engine</h3>
+                <p>Unleash the Adreno 612 GPU with custom governor profiles, thermal limit balancing, and 4D vibration feedback emulation.</p>
+                <ul class="pane-list">
+                  <li><strong>GPA Frame Stabilizer:</strong> eliminates sudden stutter spikes.</li>
+                  <li><strong>Quick Touch 2.0:</strong> lowers touch latency on the 60Hz digitizer.</li>
+                  <li><strong>Game Focus Mode:</strong> blocks notifications and calls during matches.</li>
+                </ul>
+              </div>
+              <div class="pane-card-preview">
+                <div class="game-hud">
+                  <div class="hud-top">
+                    <span class="hud-tag">PERFORMANCE MODE: HYPER</span>
+                    <span class="hud-fps">60.0 FPS</span>
+                  </div>
+                  <div class="hud-bars">
+                    <div class="hud-bar-row">
+                      <span>CPU (Snapdragon 675)</span>
+                      <div class="hud-bar"><div class="hud-fill" style="width: 58%"></div></div>
+                    </div>
+                    <div class="hud-bar-row">
+                      <span>GPU (Adreno 612)</span>
+                      <div class="hud-bar"><div class="hud-fill" style="width: 72%"></div></div>
+                    </div>
+                    <div class="hud-bar-row">
+                      <span>Thermals</span>
+                      <div class="hud-bar"><div class="hud-fill green" style="width: 36%"></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hardware Status Matrix -->
+  <section class="section status-section" id="status">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">DEVICE HEALTH</span>
+        <h2 class="section-title">Hardware Compatibility Status</h2>
+        <p class="section-desc">Real-time status tracker for all Samsung Galaxy A70 (SM-A705FN/DS/GM) hardware modules.</p>
+      </div>
+
+      <div class="status-grid">
+        <div class="status-card ok">
+          <div class="status-indicator"></div>
+          <div class="status-meta">
+            <h4>RIL & Dual SIM 4G VoLTE</h4>
+            <p>Both SIM cards, LTE data, VoLTE calls, and SMS working flawlessly.</p>
+          </div>
+          <span class="status-badge">Working</span>
+        </div>
+
+        <div class="status-card ok">
+          <div class="status-indicator"></div>
+          <div class="status-meta">
+            <h4>Wi-Fi & Mobile Hotspot</h4>
+            <p>Dual-band 2.4GHz & 5GHz Wi-Fi ac, Wi-Fi Direct, and tethering.</p>
+          </div>
+          <span class="status-badge">Working</span>
+        </div>
+
+        <div class="status-card ok">
+          <div class="status-indicator"></div>
+          <div class="status-meta">
+            <h4>In-Display Fingerprint Sensor</h4>
+            <p>Optical sensor driver ported with fast wake and unlock animation.</p>
+          </div>
+          <span class="status-badge">Working</span>
+        </div>
+
+        <div class="status-card ok">
+          <div class="status-indicator"></div>
+          <div class="status-meta">
+            <h4>Triple Camera System</h4>
+            <p>32MP Main, 8MP Ultra-Wide, and 5MP Depth sensors with flashlight.</p>
+          </div>
+          <span class="status-badge">Working</span>
+        </div>
+
+        <div class="status-card ok">
+          <div class="status-indicator"></div>
+          <div class="status-meta">
+            <h4>Bluetooth 5.0 & Audio</h4>
+            <p>A2DP, LDAC, aptX HD, 3.5mm headphone jack, mic, and earpiece.</p>
+          </div>
+          <span class="status-badge">Working</span>
+        </div>
+
+        <div class="status-card ok">
+          <div class="status-indicator"></div>
+          <div class="status-meta">
+            <h4>Sensors & GPS</h4>
+            <p>Accelerometer, Gyroscope, Proximity, Compass, and A-GPS/GLONASS.</p>
+          </div>
+          <span class="status-badge">Working</span>
+        </div>
+
+        <div class="status-card ok">
+          <div class="status-indicator"></div>
+          <div class="status-meta">
+            <h4>Super AMOLED & AOD</h4>
+            <p>FHD+ 1080x2400 resolution, Always-On Display, ambient brightness.</p>
+          </div>
+          <span class="status-badge">Working</span>
+        </div>
+
+        <div class="status-card testing">
+          <div class="status-indicator testing-ind"></div>
+          <div class="status-meta">
+            <h4>NFC / Contactless Pay</h4>
+            <p>Hardware detected; firmware patch undergoing final testing.</p>
+          </div>
+          <span class="status-badge badge-testing">In Progress</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Section -->
+  <section class="section download-section" id="download">
+    <div class="container">
+      <div class="download-card">
+        <div class="download-glow"></div>
+        <div class="download-content">
+          <span class="section-tag">LATEST RELEASE</span>
+          <h2 class="download-title">Download ColorOS 16.1 for Galaxy A70</h2>
+          <p class="download-desc">
+            Get the full flashable zip package. Clean install recommended. Includes OnePlus 13 exclusive wallpaper pack and pre-patched Google services.
+          </p>
+
+          <div class="release-info-bar">
+            <div class="rib-col">
+              <span class="rib-label">Version</span>
+              <span class="rib-val">v16.1.0-OP13-PORT</span>
+            </div>
+            <div class="rib-col">
+              <span class="rib-label">File Size</span>
+              <span class="rib-val">3.24 GB</span>
+            </div>
+            <div class="rib-col">
+              <span class="rib-label">Build Date</span>
+              <span class="rib-val">2026.11.28</span>
+            </div>
+            <div class="rib-col">
+              <span class="rib-label">Security Patch</span>
+              <span class="rib-val">November 2026</span>
+            </div>
+          </div>
+
+          <div class="download-buttons-group">
+            <button class="btn-primary btn-large" id="cardDownloadBtn">
+              <span class="btn-shimmer"></span>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Download ROM Package (Zip)</span>
+            </button>
+
+            <button class="btn-secondary" id="openMirrorsBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span>Mirror Links</span>
+            </button>
+          </div>
+
+          <!-- Checksum Box -->
+          <div class="checksum-box">
+            <span class="cs-label">SHA-256 Checksum:</span>
+            <code id="checksumCode">e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</code>
+            <button class="copy-cs-btn" id="copyChecksumBtn" title="Copy Checksum">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span id="copyText">Copy</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Installation Steps -->
+  <section class="section install-section" id="installation">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">HOW TO FLASH</span>
+        <h2 class="section-title">Step-by-Step Installation</h2>
+        <p class="section-desc">Ensure your bootloader is unlocked before proceeding. Always back up your important data!</p>
+      </div>
+
+      <div class="install-timeline">
+        <div class="install-step">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h4>Prerequisites & Bootloader</h4>
+            <p>Unlock your Galaxy A70 bootloader via Developer Options. Install Samsung USB drivers and ensure your battery is charged above 60%.</p>
+          </div>
+        </div>
+
+        <div class="install-step">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h4>Custom Recovery (TWRP / OrangeFox)</h4>
+            <p>Flash the latest custom recovery via Odin in the AP slot along with the required vbmeta image to bypass Samsung verification.</p>
+          </div>
+        </div>
+
+        <div class="install-step">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h4>Wipe Data & Partitions</h4>
+            <p>Reboot to TWRP. Go to <em>Wipe &gt; Advanced Wipe</em> and select <code>Dalvik / ART Cache</code>, <code>System</code>, <code>Vendor</code>, and <code>Data</code>. (Format Data with <code>yes</code> if coming from One UI).</p>
+          </div>
+        </div>
+
+        <div class="install-step">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h4>Flash ColorOS 16.1 Zip</h4>
+            <p>Transfer <code>ColorOS_16.1_OnePlus13_GalaxyA70.zip</code> to your phone storage or USB-OTG. Flash the zip and wait 3-5 minutes for patching to complete.</p>
+          </div>
+        </div>
+
+        <div class="install-step">
+          <div class="step-num">05</div>
+          <div class="step-content">
+            <h4>Reboot & Welcome to ColorOS</h4>
+            <p>Reboot system. First boot may take 5-7 minutes as art cache compiles. Enjoy the OnePlus 13 fluid experience on your Galaxy A70!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section faq-section" id="faq">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">GOT QUESTIONS?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Which Galaxy A70 variants are supported?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>All Qualcomm Snapdragon 675 models of Galaxy A70 are supported: SM-A705FN, SM-A705GM, SM-A705MN, SM-A7050, and SM-A705W.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Does it have Google Play Store and Banking apps support?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! Full Google Mobile Services (GMS) are pre-integrated. SafetyNet & Play Integrity pass out of the box, allowing Google Wallet, banking applications, and streaming apps to run normally.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I root the device with Magisk or KernelSU?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. The boot image is fully compatible with Magisk v27+ and KernelSU. You can flash the Magisk zip right after installing the ROM.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How is battery life compared to stock One UI?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Because Samsung Knox background services are removed and OnePlus 13's aggressive deep sleep doze engine is used, users report 7-9 hours of screen-on-time on the 4500mAh cell.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community & Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand-col">
+        <div class="footer-logo">
+          <span class="brand-badge">A70</span>
+          <span class="brand-text">Color<span>OS</span> 16.1</span>
+        </div>
+        <p class="footer-tagline">Porting flagship OnePlus software excellence to beloved community devices.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/A70Team/A70Team.github.io" target="_blank" rel="noopener" class="social-link" title="GitHub Repository">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+          <a href="#download" class="social-link" title="Telegram Channel">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h5>Quick Links</h5>
+        <a href="#hero">Back to Top</a>
+        <a href="#features">Features</a>
+        <a href="#showcase">OnePlus 13 UI</a>
+        <a href="#installation">Flashing Steps</a>
+      </div>
+
+      <div class="footer-links-col">
+        <h5>Community</h5>
+        <a href="https://github.com/A70Team/A70Team.github.io" target="_blank" rel="noopener">GitHub Project</a>
+        <a href="#download">Download Mirror</a>
+        <a href="#status">Working Status</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p>© 2026 A70 Team. Custom ROM project. Not affiliated with Samsung, OnePlus, or OPPO.</p>
+        <p class="footer-disclaimer">ColorOS & OxygenOS are trademarks of OnePlus and OPPO. Galaxy is a trademark of Samsung Electronics.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Download Modal -->
+  <div class="modal-overlay" id="downloadModal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="closeModalBtn" aria-label="Close modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+
+      <div class="modal-header">
+        <div class="modal-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Select Download Mirror
+        </div>
+        <h3>ColorOS 16.1 for Galaxy A70</h3>
+        <p>Package: <code>ColorOS_16.1_OnePlus13_a70q_202611.zip</code> (3.24 GB)</p>
+      </div>
+
+      <div class="modal-mirrors">
+        <a href="javascript:void(0)" class="mirror-item" onclick="triggerDummyDownload('SourceForge')">
+          <div class="mirror-icon sf">SF</div>
+          <div class="mirror-details">
+            <span class="mirror-name">SourceForge (Fast Global CDN)</span>
+            <span class="mirror-speed">High Speed • Direct Zip</span>
+          </div>
+          <span class="mirror-action">Download</span>
+        </a>
+
+        <a href="javascript:void(0)" class="mirror-item" onclick="triggerDummyDownload('Google Drive')">
+          <div class="mirror-icon gd">GD</div>
+          <div class="mirror-details">
+            <span class="mirror-name">Google Drive Mirror</span>
+            <span class="mirror-speed">Unlimited Bandwidth • Cloud</span>
+          </div>
+          <span class="mirror-action">Download</span>
+        </a>
+
+        <a href="javascript:void(0)" class="mirror-item" onclick="triggerDummyDownload('Mega.nz')">
+          <div class="mirror-icon mega">M</div>
+          <div class="mirror-details">
+            <span class="mirror-name">Mega.nz Mirror</span>
+            <span class="mirror-speed">Encrypted Storage Mirror</span>
+          </div>
+          <span class="mirror-action">Download</span>
+        </a>
+      </div>
+
+      <div class="modal-notice">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00f2fe" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <span>Remember to verify SHA-256 before flashing in custom recovery.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="js/main.js"></script>
 </body>
-</html>   
+</html>
