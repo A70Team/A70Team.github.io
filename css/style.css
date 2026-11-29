@@ -427,15 +427,13 @@ a:hover {
   position: relative;
   width: 390px;
   max-width: 100%;
-  height: 520px;
-  /* The phone + replay pill stack can be taller than this box; anchor it
-     to the bottom instead of centering, so any extra height grows
-     downward into the section's own padding instead of upward toward
-     the sticky top bar. */
+  /* Tall enough to fit the phone image (~531px at this width) plus the
+     replay pill below it, with real headroom either side — so nothing
+     needs to be clipped or pushed toward the top bar, even mid-bounce. */
+  height: 640px;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
-  padding-top: 48px;
 }
 
 /* Iconic LineageOS / Material 3 Spinning Expressive Scalloped Shape */
@@ -1313,7 +1311,7 @@ a:hover {
   }
 
   .device-showcase {
-    height: 440px;
+    height: 560px;
   }
 
   .bouncy-phone-img {
