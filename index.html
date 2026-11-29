@@ -3,676 +3,590 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ColorOS For The Galaxy A70 | Ported from OnePlus 13</title>
-  <meta name="description" content="Experience ColorOS 16.1 based on OnePlus 13, crafted with passion for the Samsung Galaxy A70 (a70q). Download A705FN-ColorOS.zip and follow our easy flashing guide.">
-  <meta name="keywords" content="Galaxy A70, Samsung A70, A705FN-ColorOS.zip, OnePlus 13 Port, Custom ROM, Android, A70 Team, OxygenOS">
+  <title>ColorOS For The Galaxy A70 | OnePlus 13 Port</title>
+  <meta name="description" content="ColorOS 16.1 based on OnePlus 13 for the Samsung Galaxy A70 (a70q). Clean Material Design 3 experience, 25W fast charging, and easy installation.">
+  <meta name="keywords" content="Galaxy A70, Samsung A70, A705FN-ColorOS.zip, OnePlus 13 Port, ColorOS 16.1, Custom ROM, Android">
   <meta name="author" content="A70 Team">
-  <meta property="og:title" content="ColorOS For The Galaxy A70">
-  <meta property="og:description" content="A labor of love: OnePlus 13 ColorOS experience ported to the Samsung Galaxy A70.">
-  <meta property="og:type" content="website">
 
-  <!-- Google Fonts: Warm, human, and modern -->
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 </head>
 <body>
-  <!-- Soft, warm organic ambient backdrops -->
-  <div class="ambient-glow glow-1"></div>
-  <div class="ambient-glow glow-2"></div>
-  <div class="ambient-glow glow-3"></div>
 
-  <!-- Navbar -->
-  <header class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="nav-brand">
-        <span class="brand-badge">A70</span>
-        <span class="brand-text">Color<span>OS</span> <small>16.1</small></span>
+  <!-- Material 3 Top App Bar -->
+  <header class="m3-top-bar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-link" aria-label="A70 ColorOS Home">
+        <img src="assets/logo.svg" alt="A70" class="brand-logo-img">
+        <span class="brand-divider"></span>
+        <span class="brand-title">ColorOS <span class="m3-badge-small">16.1</span></span>
       </a>
 
-      <nav class="nav-links">
-        <a href="#hero">Home</a>
-        <a href="#features">Features</a>
-        <a href="#status">Status</a>
-        <a href="#installation">Install Guide</a>
-        <a href="#faq">FAQ</a>
-        <a href="https://t.me/a70chad" target="_blank" rel="noopener" class="nav-telegram-link">Telegram</a>
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <a href="#features" class="nav-item">Features</a>
+        <a href="#status" class="nav-item">Status</a>
+        <a href="#installation" class="nav-item">Install Guide</a>
+        <a href="#faq" class="nav-item">FAQ</a>
+        <a href="https://t.me/a70chad" target="_blank" rel="noopener" class="nav-item nav-item-accent">Telegram</a>
       </nav>
 
-      <div class="nav-actions">
-        <!-- Theme Toggle (Dark / Light) -->
-        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Light and Dark Mode" title="Toggle Theme">
-          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <div class="nav-controls">
+        <button class="m3-icon-btn" id="themeToggleBtn" aria-label="Switch Dark or Light Theme" title="Toggle Dark / Light Mode">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
 
-        <a href="#download" class="nav-btn-download">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          <span>Get ROM</span>
+        <a href="#download" class="m3-btn m3-btn-filled m3-btn-sm">
+          <span>Download</span>
         </a>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero" id="hero">
-    <div class="container hero-layout">
-      <!-- Left: Heading & Call to Actions -->
-      <div class="hero-content">
-        <!-- Passion Badge -->
-        <div class="version-tag">
-          <span class="heart-dot">♥</span>
-          <span class="tag-title">COMMUNITY CRAFTED</span>
-          <span class="tag-sep">•</span>
-          <span class="tag-meta">OnePlus 13 Port</span>
+  <main>
+    <!-- Hero Section (LineageOS-inspired layout + Spinning Material 3 Shape) -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-text-col">
+          <div class="m3-chip-tonal">
+            <span class="chip-indicator"></span>
+            <span>OnePlus 13 Port • Android 15 Base</span>
+          </div>
+
+          <h1 class="hero-display">
+            ColorOS For The <span class="primary-accent">Galaxy A70</span>
+          </h1>
+
+          <p class="hero-lead">
+            A community-built port bringing the fluidity of OnePlus 13 ColorOS 16.1 to the Samsung Galaxy A70 (a70q). Crafted for daily reliability, clean visuals, and smooth performance on Snapdragon 675.
+          </p>
+
+          <!-- Material 3 Action Buttons -->
+          <div class="hero-actions">
+            <button class="m3-btn m3-btn-filled m3-btn-lg" id="mainDownloadBtn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Download A705FN-ColorOS.zip</span>
+            </button>
+
+            <a href="#installation" class="m3-btn m3-btn-tonal m3-btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span>Install Guide</span>
+            </a>
+
+            <a href="https://t.me/a70chad" target="_blank" rel="noopener" class="m3-btn m3-btn-outlined m3-btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+              <span>t.me/a70chad</span>
+            </a>
+          </div>
+
+          <!-- Clean Material 3 Spec Surface Strip -->
+          <div class="m3-spec-strip">
+            <div class="spec-cell">
+              <span class="spec-k">Base</span>
+              <span class="spec-v">OnePlus 13</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-k">Device</span>
+              <span class="spec-v">Galaxy A70 (a70q)</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-k">Package</span>
+              <span class="spec-v">A705FN-ColorOS.zip</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-k">Size</span>
+              <span class="spec-v">3.24 GB</span>
+            </div>
+          </div>
         </div>
 
-        <!-- Main Hero Title -->
-        <h1 class="hero-title">
-          ColorOS For The<br>
-          <span class="gradient-text">Galaxy A70</span>
-        </h1>
+        <!-- Hero Right: Spinning Material 3 Expressive Shape + Bouncing Galaxy A70 -->
+        <div class="hero-device-col">
+          <div class="device-showcase">
+            <!-- Spinning Material 3 Scalloped Shape (LineageOS-style backdrop) -->
+            <svg class="m3-spinning-shape" viewBox="0 0 400 400" aria-hidden="true">
+              <path d="M 380.00 200.00 L 377.61 209.31 L 371.06 217.98 L 361.98 225.66 L 352.59 232.43 L 345.03 238.86 L 340.76 245.73 L 340.17 253.81 L 342.51 263.45 L 346.13 274.45 L 348.96 286.00 L 349.16 296.87 L 345.62 305.80 L 338.22 311.93 L 327.82 315.09 L 315.97 315.97 L 304.38 315.93 L 294.49 316.68 L 286.99 319.73 L 281.77 325.92 L 278.00 335.10 L 274.45 346.13 L 269.96 357.13 L 263.74 366.04 L 255.62 371.19 L 246.03 371.80 L 235.76 368.24 L 225.66 361.98 L 216.31 355.15 L 207.86 349.94 L 200.00 348.00 L 192.14 349.94 L 183.69 355.15 L 174.34 361.98 L 164.24 368.24 L 153.97 371.80 L 144.38 371.19 L 136.26 366.04 L 130.04 357.13 L 125.55 346.13 L 122.00 335.10 L 118.23 325.92 L 113.01 319.73 L 105.51 316.68 L 95.62 315.93 L 84.03 315.97 L 72.18 315.09 L 61.78 311.93 L 54.38 305.80 L 50.84 296.87 L 51.04 286.00 L 53.87 274.45 L 57.49 263.45 L 59.83 253.81 L 59.24 245.73 L 54.97 238.86 L 47.41 232.43 L 38.02 225.66 L 28.94 217.98 L 22.39 209.31 L 20.00 200.00 L 22.39 190.69 L 28.94 182.02 L 38.02 174.34 L 47.41 167.57 L 54.97 161.14 L 59.24 154.27 L 59.83 146.19 L 57.49 136.55 L 53.87 125.55 L 51.04 114.00 L 50.84 103.13 L 54.38 94.20 L 61.78 88.07 L 72.18 84.91 L 84.03 84.03 L 95.62 84.07 L 105.51 83.32 L 113.01 80.27 L 118.23 74.08 L 122.00 64.90 L 125.55 53.87 L 130.04 42.87 L 136.26 33.96 L 144.38 28.81 L 153.97 28.20 L 164.24 31.76 L 174.34 38.02 L 183.69 44.85 L 192.14 50.06 L 200.00 52.00 L 207.86 50.06 L 216.31 44.85 L 225.66 38.02 L 235.76 31.76 L 246.03 28.20 L 255.62 28.81 L 263.74 33.96 L 269.96 42.87 L 274.45 53.87 L 278.00 64.90 L 281.77 74.08 L 286.99 80.27 L 294.49 83.32 L 304.38 84.07 L 315.97 84.03 L 327.82 84.91 L 338.22 88.07 L 345.62 94.20 L 349.16 103.13 L 348.96 114.00 L 346.13 125.55 L 342.51 136.55 L 340.17 146.19 L 340.76 154.27 L 345.03 161.14 L 352.59 167.57 L 361.98 174.34 L 371.06 182.02 L 377.61 190.69 Z" />
+            </svg>
 
-        <p class="hero-subtitle">
-          A passion project built with care, patience, and lots of late-night testing. Bringing the fluid elegance of <strong>OnePlus 13 ColorOS 16.1</strong> straight to the beloved <strong>Samsung Galaxy A70 (a70q)</strong>.
-        </p>
+            <!-- Secondary subtle inner spinning ring -->
+            <div class="m3-spinning-ring" aria-hidden="true"></div>
 
-        <!-- CTA Buttons -->
-        <div class="hero-cta-group">
-          <button class="btn-primary" id="mainDownloadBtn">
-            <div class="btn-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <!-- Bouncing Galaxy A70 Phone -->
+            <div class="bouncy-phone-wrapper animate-bounce" id="phoneWrapper" title="Click to bounce the Galaxy A70">
+              <img
+                src="assets/a70q.png"
+                alt="Samsung Galaxy A70 (a70q)"
+                class="bouncy-phone-img"
+                id="bouncyPhoneImg"
+              >
+              <button class="m3-btn m3-btn-tonal m3-btn-xs bounce-replay-pill" id="replayBounceBtn" type="button">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.19"/></svg>
+                <span>Bounce A70</span>
+              </button>
             </div>
-            <div class="btn-label-group">
-              <span class="btn-main-text">Download A705FN-ColorOS.zip</span>
-              <span class="btn-sub-text">Build v16.1.0 • 3.24 GB • Free & Open</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Material 3 Features Section -->
+    <section class="m3-section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="m3-eyebrow">Highlights</span>
+          <h2 class="m3-headline">Built for the Galaxy A70</h2>
+          <p class="m3-subheadline">OnePlus 13 system features adapted and tuned for the Snapdragon 675 hardware.</p>
+        </div>
+
+        <div class="m3-card-grid">
+          <article class="m3-card">
+            <div class="m3-icon-container m3-tone-primary">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
             </div>
-          </button>
+            <h3>Aquamorphic Design</h3>
+            <p>Fluid animation curves, dynamic system colors, and redesigned system apps directly from ColorOS 16.1.</p>
+          </article>
 
-          <a href="#installation" class="btn-secondary">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
-            <span>Flashing Guide</span>
-          </a>
+          <article class="m3-card">
+            <div class="m3-icon-container m3-tone-secondary">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>Trinity Engine Tuning</h3>
+            <p>Memory management and CPU governor curves calibrated specifically for Snapdragon 675 to keep daily tasks smooth.</p>
+          </article>
 
-          <a href="https://t.me/a70chad" target="_blank" rel="noopener" class="btn-telegram">
+          <article class="m3-card">
+            <div class="m3-icon-container m3-tone-tertiary">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+            </div>
+            <h3>Aqua Dynamics</h3>
+            <p>Contextual live notification capsules for timers, charging state, and media playback without interrupting your screen.</p>
+          </article>
+
+          <article class="m3-card">
+            <div class="m3-icon-container m3-tone-primary">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <h3>25W Super Fast Charging</h3>
+            <p>Preserves Samsung's 25W fast charging protocol alongside OnePlus battery health monitoring for the 4500mAh cell.</p>
+          </article>
+
+          <article class="m3-card">
+            <div class="m3-icon-container m3-tone-secondary">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19 4h-3.5l-1-2h-5l-1 2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/></svg>
+            </div>
+            <h3>32MP Ultra-Clear Camera</h3>
+            <p>Tailored camera HAL integration supporting the 32MP main lens, 8MP ultra-wide, depth sensor, HDR, and 4K recording.</p>
+          </article>
+
+          <article class="m3-card">
+            <div class="m3-icon-container m3-tone-warning">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Knox-Free (Integrity WIP)</h3>
+            <p>Stripped of Samsung bloatware. SafetyNet & Play Integrity are not passing out of the box yet and remain under active work.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hardware Compatibility Status (Material 3 List Grid) -->
+    <section class="m3-section m3-section-alt" id="status">
+      <div class="container">
+        <div class="section-head">
+          <span class="m3-eyebrow">Compatibility</span>
+          <h2 class="m3-headline">Hardware Status</h2>
+          <p class="m3-subheadline">Honest tracking of what currently works and what the team is still investigating.</p>
+        </div>
+
+        <div class="status-grid">
+          <div class="m3-status-item">
+            <div class="status-text">
+              <h4>RIL &amp; Dual SIM 4G VoLTE</h4>
+              <p>Dual SIM mobile data, VoLTE voice calls, and SMS.</p>
+            </div>
+            <span class="m3-status-chip chip-ok">Working</span>
+          </div>
+
+          <div class="m3-status-item">
+            <div class="status-text">
+              <h4>Wi-Fi &amp; Mobile Hotspot</h4>
+              <p>Dual-band 2.4GHz / 5GHz Wi-Fi and hotspot tethering.</p>
+            </div>
+            <span class="m3-status-chip chip-ok">Working</span>
+          </div>
+
+          <div class="m3-status-item">
+            <div class="status-text">
+              <h4>In-Display Optical Fingerprint</h4>
+              <p>Optical sensor calibrated with unlock animations.</p>
+            </div>
+            <span class="m3-status-chip chip-ok">Working</span>
+          </div>
+
+          <div class="m3-status-item">
+            <div class="status-text">
+              <h4>Triple Camera &amp; Flash</h4>
+              <p>32MP Primary, 8MP Ultrawide, 5MP Depth, and LED flash.</p>
+            </div>
+            <span class="m3-status-chip chip-ok">Working</span>
+          </div>
+
+          <div class="m3-status-item">
+            <div class="status-text">
+              <h4>Bluetooth 5.0 &amp; Audio Jack</h4>
+              <p>Bluetooth audio, 3.5mm jack, microphones, and speaker.</p>
+            </div>
+            <span class="m3-status-chip chip-ok">Working</span>
+          </div>
+
+          <div class="m3-status-item">
+            <div class="status-text">
+              <h4>Sensors &amp; GPS</h4>
+              <p>Accelerometer, gyroscope, proximity, compass, and GPS.</p>
+            </div>
+            <span class="m3-status-chip chip-ok">Working</span>
+          </div>
+
+          <div class="m3-status-item">
+            <div class="status-text">
+              <h4>Super AMOLED &amp; AOD</h4>
+              <p>1080x2400 FHD+ panel, Always-On Display, and auto-brightness.</p>
+            </div>
+            <span class="m3-status-chip chip-ok">Working</span>
+          </div>
+
+          <div class="m3-status-item">
+            <div class="status-text">
+              <h4>VoWiFi (Wi-Fi Calling) &amp; IMS</h4>
+              <p>Carrier IMS profile mapping is currently being tested.</p>
+            </div>
+            <span class="m3-status-chip chip-wip">Unsure / Testing</span>
+          </div>
+
+          <div class="m3-status-item">
+            <div class="status-text">
+              <h4>SafetyNet &amp; Play Integrity</h4>
+              <p>Not passing out of the box yet; we are still working on this.</p>
+            </div>
+            <span class="m3-status-chip chip-wip">Need To Work On</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Material 3 Download Banner -->
+    <section class="m3-section" id="download">
+      <div class="container">
+        <div class="m3-banner-card">
+          <div class="banner-inner">
+            <span class="m3-eyebrow">Latest Build</span>
+            <h2 class="m3-headline">Download A705FN-ColorOS.zip</h2>
+            <p class="m3-subheadline">Includes system image, vendor image, BrBL kernel, and the Windows Tools flashing folder.</p>
+
+            <div class="m3-meta-row">
+              <div class="meta-pill"><strong>Package:</strong> A705FN-ColorOS.zip</div>
+              <div class="meta-pill"><strong>Size:</strong> 3.24 GB</div>
+              <div class="meta-pill"><strong>Base:</strong> OnePlus 13 (ColorOS 16.1)</div>
+              <div class="meta-pill"><strong>Telegram:</strong> <a href="https://t.me/a70chad" target="_blank" rel="noopener">t.me/a70chad</a></div>
+            </div>
+
+            <div class="banner-actions">
+              <button class="m3-btn m3-btn-filled m3-btn-lg" id="cardDownloadBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Download A705FN-ColorOS.zip</span>
+              </button>
+
+              <button class="m3-btn m3-btn-tonal m3-btn-lg" id="openMirrorsBtn">
+                <span>View Mirrors</span>
+              </button>
+            </div>
+
+            <div class="checksum-bar">
+              <span class="checksum-label">SHA-256:</span>
+              <code id="checksumCode">e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</code>
+              <button class="m3-btn m3-btn-outlined m3-btn-xs" id="copyChecksumBtn" type="button">
+                <span id="copyText">Copy</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9-Step Flashing Guide (Material 3 Cards + Python Requirement + Copyable Raw Commands) -->
+    <section class="m3-section m3-section-alt" id="installation">
+      <div class="container">
+        <div class="section-head">
+          <span class="m3-eyebrow">Flashing Instructions</span>
+          <h2 class="m3-headline">How to Install ColorOS</h2>
+          <p class="m3-subheadline">Follow these 9 steps carefully on your Windows PC. Use the copy buttons to copy the exact commands.</p>
+        </div>
+
+        <!-- Python 3 Requirement Material 3 Banner -->
+        <div class="m3-callout-card">
+          <div class="callout-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <div class="callout-body">
+            <h4>Requires Python 3 Installed on Your PC</h4>
+            <p>Flashing the system partition uses <code>flash_system.py</code>. Download and install <strong>Python 3</strong> from <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">python.org</a> before starting, and make sure to check <strong>"Add python.exe to PATH"</strong> during installation.</p>
+          </div>
+        </div>
+
+        <div class="steps-list">
+          <!-- Step 1 -->
+          <div class="m3-step-card">
+            <div class="step-badge">1</div>
+            <div class="step-body">
+              <h4>Download A705FN-ColorOS.zip</h4>
+              <p>Download the ROM archive <strong>A705FN-ColorOS.zip</strong> to your computer from the download section above.</p>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="m3-step-card">
+            <div class="step-badge">2</div>
+            <div class="step-body">
+              <h4>Extract the Zip Inside Your PC</h4>
+              <p>Unzip <strong>A705FN-ColorOS.zip</strong> into an accessible folder on your PC using 7-Zip, WinRAR, or Windows Explorer.</p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="m3-step-card">
+            <div class="step-badge">3</div>
+            <div class="step-body">
+              <h4>Open Tools Inside the Folder</h4>
+              <p>Open the extracted folder and navigate into the <strong>Tools</strong> subfolder containing the Python flash script, fastboot, and images.</p>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="m3-step-card">
+            <div class="step-badge">4</div>
+            <div class="step-body">
+              <h4>Click on Path in Explorer and Type "cmd"</h4>
+              <p>Click on the folder path bar at the top of File Explorer, type <strong><code>cmd</code></strong>, and press <strong>Enter</strong> to open Command Prompt in that folder. Boot your Galaxy A70 into <strong>Fastboot Mode</strong> and connect it via USB.</p>
+            </div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="m3-step-card">
+            <div class="step-badge">5</div>
+            <div class="step-body">
+              <h4>Run This Command to Flash System</h4>
+              <p>Execute the Python script to flash the ColorOS system image onto your device:</p>
+              <div class="m3-cmd-box">
+                <code class="m3-cmd-code"><strong>python flash_system.py system.img fastboot.exe work</strong></code>
+                <button class="m3-btn m3-btn-tonal m3-btn-xs cmd-copy-btn" data-copy="python flash_system.py system.img fastboot.exe work" type="button">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 6 -->
+          <div class="m3-step-card">
+            <div class="step-badge">6</div>
+            <div class="step-body">
+              <h4>Run This Command to Flash Vendor</h4>
+              <p>Flash the matching vendor partition image via Fastboot:</p>
+              <div class="m3-cmd-box">
+                <code class="m3-cmd-code"><strong>fastboot flash vendor vendor.img</strong></code>
+                <button class="m3-btn m3-btn-tonal m3-btn-xs cmd-copy-btn" data-copy="fastboot flash vendor vendor.img" type="button">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 7 -->
+          <div class="m3-step-card">
+            <div class="step-badge">7</div>
+            <div class="step-body">
+              <h4>Flash BrBL Kernel with ADB Sideload</h4>
+              <p>Boot into Custom Recovery, navigate to <strong>ADB Sideload</strong>, and flash the BrBL Kernel package:</p>
+              <div class="m3-cmd-box">
+                <code class="m3-cmd-code"><strong>adb sideload BrBL-Kernel.zip</strong></code>
+                <button class="m3-btn m3-btn-tonal m3-btn-xs cmd-copy-btn" data-copy="adb sideload BrBL-Kernel.zip" type="button">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 8 -->
+          <div class="m3-step-card">
+            <div class="step-badge">8</div>
+            <div class="step-body">
+              <h4>Enter Recovery and Format Data</h4>
+              <p>In your recovery menu, tap <strong>Factory Reset</strong>, then tap <strong>Format data</strong>, and click <strong>Format data</strong> to confirm. This clears encryption so the device boots cleanly.</p>
+            </div>
+          </div>
+
+          <!-- Step 9 -->
+          <div class="m3-step-card m3-step-highlight">
+            <div class="step-badge">9</div>
+            <div class="step-body">
+              <h4>Reboot and Enjoy ColorOS!</h4>
+              <p>Tap <strong>Reboot System</strong>. First boot will take a few minutes to initialize. Welcome to ColorOS 16.1 on your Galaxy A70!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="m3-section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="m3-eyebrow">Support</span>
+          <h2 class="m3-headline">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="m3-faq-list">
+          <div class="m3-faq-item">
+            <button class="m3-faq-trigger" type="button">
+              <span>Which Galaxy A70 models are supported?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="m3-faq-content">
+              <p>All Snapdragon 675 models of the Samsung Galaxy A70 are supported: SM-A705FN, SM-A705GM, SM-A705MN, SM-A7050, and SM-A705W.</p>
+            </div>
+          </div>
+
+          <div class="m3-faq-item">
+            <button class="m3-faq-trigger" type="button">
+              <span>Do SafetyNet and Google Play Integrity pass out of the box?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="m3-faq-content">
+              <p><strong>Not yet out of the box.</strong> We are still actively working on SafetyNet and Play Integrity fixes. For now, Magisk or KernelSU with PlayIntegrityFix modules can be used for testing banking apps.</p>
+            </div>
+          </div>
+
+          <div class="m3-faq-item">
+            <button class="m3-faq-trigger" type="button">
+              <span>Where can I get flashing help or report issues?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="m3-faq-content">
+              <p>Join our Telegram community at <a href="https://t.me/a70chad" target="_blank" rel="noopener">t.me/a70chad</a> for community support, test builds, and discussions.</p>
+            </div>
+          </div>
+
+          <div class="m3-faq-item">
+            <button class="m3-faq-trigger" type="button">
+              <span>Can I root with Magisk or KernelSU?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="m3-faq-content">
+              <p>Yes, the BrBL kernel and boot partition work with Magisk v27+ and KernelSU.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal LineageOS-Inspired Footer -->
+  <footer class="m3-footer">
+    <div class="container footer-grid">
+      <div class="footer-col-brand">
+        <a href="#hero" class="brand-link">
+          <img src="assets/logo.svg" alt="A70" class="brand-logo-img">
+          <span class="brand-divider"></span>
+          <span class="brand-title">ColorOS 16.1</span>
+        </a>
+        <p class="footer-note">Independent custom ROM port bringing OnePlus 13 ColorOS to the Samsung Galaxy A70.</p>
+        <div class="footer-social-row">
+          <a href="https://t.me/a70chad" target="_blank" rel="noopener" class="m3-icon-btn" title="Telegram (t.me/a70chad)">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
-            <span>t.me/a70chad</span>
           </a>
-        </div>
-
-        <!-- Quick Specs Badges -->
-        <div class="specs-ribbon">
-          <div class="spec-item">
-            <span class="spec-label">Base Device</span>
-            <span class="spec-val">OnePlus 13</span>
-          </div>
-          <div class="spec-divider"></div>
-          <div class="spec-item">
-            <span class="spec-label">Target Model</span>
-            <span class="spec-val">Galaxy A70 (a70q)</span>
-          </div>
-          <div class="spec-divider"></div>
-          <div class="spec-item">
-            <span class="spec-label">Package Name</span>
-            <span class="spec-val">A705FN-ColorOS.zip</span>
-          </div>
-          <div class="spec-divider"></div>
-          <div class="spec-item">
-            <span class="spec-label">Status</span>
-            <span class="spec-val highlight-green">Daily Driver Ready</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right: Real A70Q Phone Image with Clean Spring Bounce -->
-      <div class="hero-visual">
-        <div class="phone-stage">
-          <div class="phone-glow"></div>
-          <div class="bouncy-phone-wrapper animate-bounce" id="phoneWrapper" title="Click to bounce the Galaxy A70 again!">
-            <img 
-              src="assets/a70q.png" 
-              alt="Samsung Galaxy A70 (a70q)" 
-              class="bouncy-phone-img" 
-              id="bouncyPhoneImg"
-            >
-            <div class="phone-ambient-ring"></div>
-            <button class="replay-bounce-float" id="replayBounceBtn" title="Bounce A70">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.19"/></svg>
-              <span>Bounce A70</span>
-            </button>
-          </div>
-
-          <!-- Decorative floating tags around phone -->
-          <div class="floating-chip chip-top">
-            <span class="chip-dot"></span>
-            OnePlus 13 Port
-          </div>
-          <div class="floating-chip chip-bottom">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ff4757" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            VoLTE & In-Display FP OK
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Features Grid Section -->
-  <section class="section features-section" id="features">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="section-tag">CRAFTED FOR YOU</span>
-        <h2 class="section-title">What Makes ColorOS Special</h2>
-        <p class="section-desc">We took the best of OnePlus 13 software and spent months refining every driver, animation curve, and power governor for the Galaxy A70.</p>
-      </div>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon icon-rose">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
-          </div>
-          <h3>Natural Aquamorphic Flow</h3>
-          <p>Organic fluid animations, soothing physics, and peaceful soundscapes ported cleanly from the flagship OnePlus 13 firmware.</p>
-          <div class="feature-highlight">Calibrated 60Hz Smoothing</div>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon icon-amber">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-          </div>
-          <h3>Trinity Performance Tuning</h3>
-          <p>Tuned by hand for Qualcomm Snapdragon 675. Reduces background hiccups and keeps the interface snappy during daily multitasking.</p>
-          <div class="feature-highlight">Smooth Daily Navigation</div>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon icon-coral">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
-          </div>
-          <h3>Aqua Dynamics & Live Cards</h3>
-          <p>Helpful contextual capsules that notify you about active timers, audio playback, and battery charging without in-your-face popups.</p>
-          <div class="feature-highlight">Contextual Info Capsules</div>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon icon-emerald">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-          </div>
-          <h3>25W Fast Charging Intact</h3>
-          <p>Samsung's 25W charging works properly, paired with gentle battery health safeguards so the 4500mAh cell stays cool and healthy.</p>
-          <div class="feature-highlight">Full 4500mAh Battery Care</div>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon icon-indigo">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
-          </div>
-          <h3>32MP Ultra-Clear Camera</h3>
-          <p>Tailored camera integration for the Galaxy A70's 32MP main sensor, 8MP ultra-wide lens, and depth module with crisp HDR and 4K recording.</p>
-          <div class="feature-highlight">Natural Bokeh & 4K Recording</div>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon icon-warm">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
-          <h3>Knox-Free (Integrity In Progress)</h3>
-          <p>Completely stripped of Samsung bloat and Knox locks. Play Integrity and SafetyNet are actively being worked on; Magisk and KernelSU work for testing.</p>
-          <div class="feature-highlight highlight-warning">SafetyNet Work In Progress</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Hardware Status Matrix -->
-  <section class="section status-section" id="status">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="section-tag">HARDWARE HEALTH</span>
-        <h2 class="section-title">What Works & What's In Progress</h2>
-        <p class="section-desc">Honest, real-world status report for the Samsung Galaxy A70 (SM-A705FN/DS/GM) hardware modules.</p>
-      </div>
-
-      <div class="status-grid">
-        <div class="status-card ok">
-          <div class="status-indicator"></div>
-          <div class="status-meta">
-            <h4>RIL & Dual SIM 4G VoLTE</h4>
-            <p>Both SIM cards, LTE data, clear VoLTE phone calls, and SMS all working.</p>
-          </div>
-          <span class="status-badge">Working</span>
-        </div>
-
-        <div class="status-card ok">
-          <div class="status-indicator"></div>
-          <div class="status-meta">
-            <h4>Wi-Fi & Mobile Hotspot</h4>
-            <p>Dual-band 2.4GHz & 5GHz Wi-Fi ac, Wi-Fi Direct, and USB/Wi-Fi tethering.</p>
-          </div>
-          <span class="status-badge">Working</span>
-        </div>
-
-        <div class="status-card ok">
-          <div class="status-indicator"></div>
-          <div class="status-meta">
-            <h4>In-Display Optical Fingerprint</h4>
-            <p>Optical sensor calibrated with fast wake and unlock animations.</p>
-          </div>
-          <span class="status-badge">Working</span>
-        </div>
-
-        <div class="status-card ok">
-          <div class="status-indicator"></div>
-          <div class="status-meta">
-            <h4>Triple Camera System</h4>
-            <p>32MP Main, 8MP Ultra-Wide, and 5MP Depth sensors with LED flash.</p>
-          </div>
-          <span class="status-badge">Working</span>
-        </div>
-
-        <div class="status-card ok">
-          <div class="status-indicator"></div>
-          <div class="status-meta">
-            <h4>Bluetooth 5.0 & Audio Jack</h4>
-            <p>Bluetooth A2DP audio, 3.5mm headphone jack, dual microphones, and earpiece.</p>
-          </div>
-          <span class="status-badge">Working</span>
-        </div>
-
-        <div class="status-card ok">
-          <div class="status-indicator"></div>
-          <div class="status-meta">
-            <h4>Sensors & GPS Navigation</h4>
-            <p>Accelerometer, Gyroscope, Compass, Proximity, and A-GPS location.</p>
-          </div>
-          <span class="status-badge">Working</span>
-        </div>
-
-        <div class="status-card ok">
-          <div class="status-indicator"></div>
-          <div class="status-meta">
-            <h4>Super AMOLED Display</h4>
-            <p>FHD+ 1080x2400 resolution, Always-On Display, and auto brightness.</p>
-          </div>
-          <span class="status-badge">Working</span>
-        </div>
-
-        <div class="status-card testing">
-          <div class="status-indicator testing-ind"></div>
-          <div class="status-meta">
-            <h4>VoWiFi (Wi-Fi Calling) & IMS</h4>
-            <p>Carrier IMS profile mapping is currently undergoing testing and verification.</p>
-          </div>
-          <span class="status-badge badge-testing">In Progress / Unsure</span>
-        </div>
-
-        <div class="status-card testing">
-          <div class="status-indicator testing-ind"></div>
-          <div class="status-meta">
-            <h4>SafetyNet & Play Integrity</h4>
-            <p>Not passing out of the box yet; the team is actively developing fixes.</p>
-          </div>
-          <span class="status-badge badge-testing">Need To Work On</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Download Section -->
-  <section class="section download-section" id="download">
-    <div class="container">
-      <div class="download-card">
-        <div class="download-glow"></div>
-        <div class="download-content">
-          <span class="section-tag">DOWNLOAD BUILD</span>
-          <h2 class="download-title">Download A705FN-ColorOS.zip</h2>
-          <p class="download-desc">
-            Get the full flashable package for Galaxy A70. Follow the easy 9-step guide below to flash it on your device.
-          </p>
-
-          <div class="release-info-bar">
-            <div class="rib-col">
-              <span class="rib-label">File Name</span>
-              <span class="rib-val">A705FN-ColorOS.zip</span>
-            </div>
-            <div class="rib-col">
-              <span class="rib-label">File Size</span>
-              <span class="rib-val">3.24 GB</span>
-            </div>
-            <div class="rib-col">
-              <span class="rib-label">Base</span>
-              <span class="rib-val">OnePlus 13 (ColorOS 16.1)</span>
-            </div>
-            <div class="rib-col">
-              <span class="rib-label">Support Chat</span>
-              <a href="https://t.me/a70chad" target="_blank" rel="noopener" class="rib-val telegram-text">t.me/a70chad</a>
-            </div>
-          </div>
-
-          <div class="download-buttons-group">
-            <button class="btn-primary btn-large" id="cardDownloadBtn">
-              <div class="btn-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              </div>
-              <div class="btn-label-group">
-                <span class="btn-main-text">Download A705FN-ColorOS.zip</span>
-                <span class="btn-sub-text">Choose from fast mirrors</span>
-              </div>
-            </button>
-
-            <button class="btn-secondary" id="openMirrorsBtn">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-              <span>Mirror Links</span>
-            </button>
-          </div>
-
-          <!-- Checksum Box -->
-          <div class="checksum-box">
-            <span class="cs-label">SHA-256 Checksum:</span>
-            <code id="checksumCode">e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</code>
-            <button class="copy-cs-btn" id="copyChecksumBtn" title="Copy Checksum">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-              <span id="copyText">Copy</span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Installation Steps (With Python Notice & Exact Recovery Flow) -->
-  <section class="section install-section" id="installation">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="section-tag">STEP-BY-STEP FLASHING GUIDE</span>
-        <h2 class="section-title">How To Flash ColorOS On Galaxy A70</h2>
-        <p class="section-desc">A straightforward 9-step guide. Take your time, read through, and use the copy buttons to grab the exact commands.</p>
-      </div>
-
-      <!-- Crucial Python Prerequisite Notice -->
-      <div class="notice-card python-notice">
-        <div class="notice-icon">🐍</div>
-        <div class="notice-content">
-          <h4>Important: Python 3 Is Required On Your PC</h4>
-          <p>
-            Flashing the system partition uses a custom Python flashing tool (<code>flash_system.py</code>). Make sure you have <strong>Python 3</strong> installed on your Windows PC. If you don't have it yet, grab it from <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">python.org</a> and remember to tick the box <strong>"Add python.exe to PATH"</strong> during setup!
-          </p>
-        </div>
-      </div>
-
-      <div class="install-timeline">
-        <!-- Step 1 -->
-        <div class="install-step">
-          <div class="step-num">01</div>
-          <div class="step-content">
-            <h4>Download <code>A705FN-ColorOS.zip</code></h4>
-            <p>Download the official ROM package <strong>A705FN-ColorOS.zip</strong> to your PC using any of our download mirrors above.</p>
-          </div>
-        </div>
-
-        <!-- Step 2 -->
-        <div class="install-step">
-          <div class="step-num">02</div>
-          <div class="step-content">
-            <h4>Extract the ZIP Archive on your PC</h4>
-            <p>Extract the contents of <strong>A705FN-ColorOS.zip</strong> into a clean folder on your computer using 7-Zip, WinRAR, or Windows Explorer.</p>
-          </div>
-        </div>
-
-        <!-- Step 3 -->
-        <div class="install-step">
-          <div class="step-num">03</div>
-          <div class="step-content">
-            <h4>Open the <code>Tools</code> Folder</h4>
-            <p>Navigate into the extracted folder and open the folder named <strong>Tools</strong>. It contains the Python flasher, fastboot executable, and partition image files.</p>
-          </div>
-        </div>
-
-        <!-- Step 4 -->
-        <div class="install-step">
-          <div class="step-num">04</div>
-          <div class="step-content">
-            <h4>Open Command Prompt (CMD) in Explorer</h4>
-            <p>Click on the address / path bar in Windows File Explorer, type <strong><code>cmd</code></strong> and press <strong>Enter</strong>. A Command Prompt will open directly inside the <strong>Tools</strong> folder. Connect your Galaxy A70 in <strong>Fastboot Mode</strong>.</p>
-          </div>
-        </div>
-
-        <!-- Step 5 with Command & Copy Button -->
-        <div class="install-step step-with-cmd">
-          <div class="step-num">05</div>
-          <div class="step-content">
-            <h4>Flash the System Partition</h4>
-            <p>Run this Python command in the Command Prompt to flash the ColorOS system image onto your device:</p>
-            <div class="code-command-box">
-              <div class="code-command-header">
-                <span class="cmd-lang">COMMAND • SYSTEM FLASH</span>
-                <button class="cmd-copy-btn" data-copy="python flash_system.py system.img fastboot.exe work" title="Copy raw command">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                  <span>Copy</span>
-                </button>
-              </div>
-              <div class="code-command-content">
-                <code class="code-command-text"><strong>python flash_system.py system.img fastboot.exe work</strong></code>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Step 6 with Command & Copy Button -->
-        <div class="install-step step-with-cmd">
-          <div class="step-num">06</div>
-          <div class="step-content">
-            <h4>Flash the Vendor Partition</h4>
-            <p>Run this command to flash the matching vendor partition image via Fastboot:</p>
-            <div class="code-command-box">
-              <div class="code-command-header">
-                <span class="cmd-lang">COMMAND • VENDOR FLASH</span>
-                <button class="cmd-copy-btn" data-copy="fastboot flash vendor vendor.img" title="Copy raw command">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                  <span>Copy</span>
-                </button>
-              </div>
-              <div class="code-command-content">
-                <code class="code-command-text"><strong>fastboot flash vendor vendor.img</strong></code>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Step 7 with Command & Copy Button -->
-        <div class="install-step step-with-cmd">
-          <div class="step-num">07</div>
-          <div class="step-content">
-            <h4>Flash the BrBL Kernel with ADB Sideload</h4>
-            <p>Reboot your phone into Custom Recovery (TWRP / OrangeFox), go to <strong>Advanced &gt; ADB Sideload</strong>, swipe to start sideload mode, and run:</p>
-            <div class="code-command-box">
-              <div class="code-command-header">
-                <span class="cmd-lang">COMMAND • KERNEL SIDELOAD</span>
-                <button class="cmd-copy-btn" data-copy="adb sideload BrBL-Kernel.zip" title="Copy raw command">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                  <span>Copy</span>
-                </button>
-              </div>
-              <div class="code-command-content">
-                <code class="code-command-text"><strong>adb sideload BrBL-Kernel.zip</strong></code>
-              </div>
-            </div>
-            <p class="step-sub-note"><em>Tip: You can also copy <code>BrBL-Kernel.zip</code> to your phone storage / USB-OTG and install it using TWRP's Install menu.</em></p>
-          </div>
-        </div>
-
-        <!-- Step 8 (Updated exact Recovery Flow) -->
-        <div class="install-step">
-          <div class="step-num">08</div>
-          <div class="step-content">
-            <h4>Recovery: Factory Reset &amp; Format Data</h4>
-            <p>In your custom recovery, tap <strong>Factory Reset</strong>, then select <strong>Format data</strong>, and click <strong>Format data</strong> to confirm. This clears encryption and ensures a completely fresh first boot.</p>
-          </div>
-        </div>
-
-        <!-- Step 9 -->
-        <div class="install-step highlight-step">
-          <div class="step-num">09</div>
-          <div class="step-content">
-            <h4>Reboot and Enjoy ColorOS!</h4>
-            <p>Tap <strong>Reboot System</strong>. The initial boot may take 4-7 minutes while system caches build up. Sit back and enjoy <strong>ColorOS 16.1 on your Galaxy A70</strong>!</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ Section -->
-  <section class="section faq-section" id="faq">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="section-tag">COMMUNITY QUESTIONS</span>
-        <h2 class="section-title">Frequently Asked Questions</h2>
-      </div>
-
-      <div class="faq-accordion">
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>Which Galaxy A70 variants work with A705FN-ColorOS.zip?</span>
-            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p>All Qualcomm Snapdragon 675 models of the Galaxy A70 are supported: SM-A705FN, SM-A705GM, SM-A705MN, SM-A7050, and SM-A705W.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>Does SafetyNet and Play Integrity pass out of the box?</span>
-            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p><strong>Not yet out of the box.</strong> We are being completely honest with you: we still need to work on the SafetyNet and Play Integrity bypasses. For now, you can test banking apps using Magisk / KernelSU with the PlayIntegrityFix module.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>Where can I chat with the devs or ask questions?</span>
-            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p>Come join our official Telegram group at <a href="https://t.me/a70chad" target="_blank" rel="noopener" class="text-link"><strong>t.me/a70chad</strong></a>! We're there to help you flash, share tips, and hear your feedback.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>Can I root with Magisk or KernelSU?</span>
-            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p>Yes. The BrBL kernel and boot partition are compatible with Magisk v27+ and KernelSU.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Community & Footer -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <div class="footer-brand-col">
-        <div class="footer-logo">
-          <span class="brand-badge">A70</span>
-          <span class="brand-text">Color<span>OS</span> 16.1</span>
-        </div>
-        <p class="footer-tagline">Crafted with heart for the Samsung Galaxy A70 community.</p>
-        <div class="footer-socials">
-          <a href="https://t.me/a70chad" target="_blank" rel="noopener" class="social-link" title="Telegram Community (t.me/a70chad)">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
-          </a>
-          <a href="https://github.com/A70Team/A70Team.github.io" target="_blank" rel="noopener" class="social-link" title="GitHub Repository">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          <a href="https://github.com/A70Team/A70Team.github.io" target="_blank" rel="noopener" class="m3-icon-btn" title="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
           </a>
         </div>
       </div>
 
-      <div class="footer-links-col">
-        <h5>Quick Links</h5>
-        <a href="#hero">Back to Top</a>
+      <div class="footer-col-links">
+        <h5>Navigation</h5>
         <a href="#features">Features</a>
-        <a href="#status">What Works</a>
-        <a href="#installation">Flashing Steps</a>
+        <a href="#status">Hardware Status</a>
+        <a href="#installation">Install Guide</a>
+        <a href="#faq">FAQ</a>
       </div>
 
-      <div class="footer-links-col">
+      <div class="footer-col-links">
         <h5>Community</h5>
-        <a href="https://t.me/a70chad" target="_blank" rel="noopener">Telegram Chat (t.me/a70chad)</a>
-        <a href="https://github.com/A70Team/A70Team.github.io" target="_blank" rel="noopener">GitHub Project</a>
+        <a href="https://t.me/a70chad" target="_blank" rel="noopener">Telegram (t.me/a70chad)</a>
+        <a href="https://github.com/A70Team/A70Team.github.io" target="_blank" rel="noopener">GitHub Repository</a>
         <a href="#download">Download ROM</a>
       </div>
     </div>
 
-    <div class="footer-bottom">
-      <div class="container footer-bottom-flex">
-        <p>© 2026 A70 Team. Custom ROM project. Made with passion for the Galaxy A70.</p>
-        <p class="footer-disclaimer">ColorOS is a trademark of OnePlus/OPPO. Galaxy is a trademark of Samsung Electronics.</p>
-      </div>
+    <div class="container footer-legal">
+      <p>© 2026 A70 Team. Not affiliated with Samsung Electronics, OnePlus, or OPPO. All trademarks belong to their respective owners.</p>
     </div>
   </footer>
 
-  <!-- Interactive Download Modal -->
-  <div class="modal-overlay" id="downloadModal">
-    <div class="modal-card">
-      <button class="modal-close-btn" id="closeModalBtn" aria-label="Close modal">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-      </button>
+  <!-- Material 3 Dialog (Mirrors Picker) -->
+  <div class="m3-dialog-scrim" id="downloadModal">
+    <div class="m3-dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+      <div class="m3-dialog-header">
+        <h3 id="dialogTitle">Download A705FN-ColorOS.zip</h3>
+        <button class="m3-icon-btn" id="closeModalBtn" aria-label="Close">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <p class="m3-dialog-sub">Select a mirror to download <code>A705FN-ColorOS.zip</code> (3.24 GB).</p>
 
-      <div class="modal-header">
-        <div class="modal-badge">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          Select Download Mirror
-        </div>
-        <h3>A705FN-ColorOS.zip</h3>
-        <p>Package: <code>A705FN-ColorOS.zip</code> (3.24 GB)</p>
+      <div class="m3-mirror-list">
+        <button class="m3-mirror-row" onclick="triggerDummyDownload('SourceForge')" type="button">
+          <div class="mirror-badge sf">SF</div>
+          <div class="mirror-info">
+            <span class="mirror-title">SourceForge CDN</span>
+            <span class="mirror-meta">Direct Mirror • Fast Global</span>
+          </div>
+          <span class="m3-mirror-action">Download</span>
+        </button>
+
+        <button class="m3-mirror-row" onclick="triggerDummyDownload('Google Drive')" type="button">
+          <div class="mirror-badge gd">GD</div>
+          <div class="mirror-info">
+            <span class="mirror-title">Google Drive</span>
+            <span class="mirror-meta">Cloud Mirror</span>
+          </div>
+          <span class="m3-mirror-action">Download</span>
+        </button>
+
+        <button class="m3-mirror-row" onclick="triggerDummyDownload('Mega.nz')" type="button">
+          <div class="mirror-badge mega">M</div>
+          <div class="mirror-info">
+            <span class="mirror-title">Mega.nz</span>
+            <span class="mirror-meta">Encrypted Mirror</span>
+          </div>
+          <span class="m3-mirror-action">Download</span>
+        </button>
       </div>
 
-      <div class="modal-mirrors">
-        <a href="javascript:void(0)" class="mirror-item" onclick="triggerDummyDownload('SourceForge')">
-          <div class="mirror-icon sf">SF</div>
-          <div class="mirror-details">
-            <span class="mirror-name">SourceForge (Fast Global CDN)</span>
-            <span class="mirror-speed">High Speed • Direct A705FN-ColorOS.zip</span>
-          </div>
-          <span class="mirror-action">Download</span>
-        </a>
-
-        <a href="javascript:void(0)" class="mirror-item" onclick="triggerDummyDownload('Google Drive')">
-          <div class="mirror-icon gd">GD</div>
-          <div class="mirror-details">
-            <span class="mirror-name">Google Drive Mirror</span>
-            <span class="mirror-speed">Unlimited Bandwidth • Cloud Mirror</span>
-          </div>
-          <span class="mirror-action">Download</span>
-        </a>
-
-        <a href="javascript:void(0)" class="mirror-item" onclick="triggerDummyDownload('Mega.nz')">
-          <div class="mirror-icon mega">M</div>
-          <div class="mirror-details">
-            <span class="mirror-name">Mega.nz Mirror</span>
-            <span class="mirror-speed">Encrypted Storage Mirror</span>
-          </div>
-          <span class="mirror-action">Download</span>
-        </a>
-      </div>
-
-      <div class="modal-notice">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff4757" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-        <span>Need flashing help? Join our community at <a href="https://t.me/a70chad" target="_blank" rel="noopener">t.me/a70chad</a>!</span>
+      <div class="m3-dialog-foot">
+        Need help? Ask in <a href="https://t.me/a70chad" target="_blank" rel="noopener">t.me/a70chad</a>.
       </div>
     </div>
   </div>
 
-  <!-- Toast Container -->
-  <div class="toast-container" id="toastContainer"></div>
+  <!-- Material 3 Snackbar Container (No snackbars on bounce) -->
+  <div class="m3-snackbar-stack" id="toastContainer"></div>
 
   <script src="js/main.js"></script>
 </body>
