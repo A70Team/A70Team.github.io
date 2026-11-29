@@ -1,6 +1,6 @@
 /**
  * ColorOS For The Galaxy A70 (OnePlus 13 Port)
- * Main Interactive Script | GitHub Pages Ready
+ * Main Interactive Script | Material 3 & LineageOS-Inspired
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -13,18 +13,16 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 /**
- * 1. Theme Toggle Feature (Dark Mode & Light Mode)
- * Persists user preference in localStorage and respects system theme.
+ * 1. Dark / Light Theme Toggle
+ * Persists preference in localStorage and respects OS color scheme.
  */
 function initThemeToggle() {
   const themeToggleBtn = document.getElementById('themeToggleBtn');
   const savedTheme = localStorage.getItem('a70-theme');
 
-  // Apply saved theme or default to dark
   if (savedTheme) {
     document.documentElement.setAttribute('data-theme', savedTheme);
   } else {
-    // Check system preference
     const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
     document.documentElement.setAttribute('data-theme', prefersLight ? 'light' : 'dark');
   }
@@ -41,8 +39,8 @@ function initThemeToggle() {
 }
 
 /**
- * 2. Guaranteed Bouncy A70 Phone Animation
- * Pops up from bottom on open. No toast notification when pressed.
+ * 2. Bouncy A70 Phone Entrance & Re-bounce
+ * Pops up from the bottom on open. Zero snackbars/notifications when bouncing.
  */
 function initBouncyPhone() {
   const phoneWrapper = document.getElementById('phoneWrapper');
@@ -54,14 +52,10 @@ function initBouncyPhone() {
   let isAlt = false;
 
   function runBounce() {
-    // Clear any inline styles that could conflict with CSS keyframes
     phoneWrapper.style.transform = '';
     phoneWrapper.classList.remove('animate-bounce', 'animate-bounce-alt');
-
-    // Force DOM reflow to guarantee CSS animation restarts cleanly
     void phoneWrapper.offsetWidth;
 
-    // Toggle between keyframes to ensure re-trigger works reliably every time
     if (isAlt) {
       phoneWrapper.classList.add('animate-bounce');
     } else {
@@ -70,21 +64,18 @@ function initBouncyPhone() {
     isAlt = !isAlt;
   }
 
-  // Ensure initial bounce runs only when image has loaded to avoid playing invisibly
   if (phoneImg) {
     if (phoneImg.complete) {
-      // Small timeout to allow browser layout paint
-      setTimeout(runBounce, 120);
+      setTimeout(runBounce, 100);
     } else {
       phoneImg.addEventListener('load', () => {
-        setTimeout(runBounce, 120);
+        setTimeout(runBounce, 100);
       });
     }
   } else {
     runBounce();
   }
 
-  // Click on wrapper bounces image (NO toast notification)
   phoneWrapper.addEventListener('click', () => {
     runBounce();
   });
@@ -99,7 +90,6 @@ function initBouncyPhone() {
 
 /**
  * 3. Flashing Commands Raw Text Copy Buttons
- * Copies exact raw command to clipboard and provides instant visual feedback
  */
 function initCommandCopyButtons() {
   const copyButtons = document.querySelectorAll('.cmd-copy-btn');
@@ -120,20 +110,17 @@ function initCommandCopyButtons() {
         btn.classList.add('copied');
         if (textSpan) textSpan.textContent = 'Copied!';
 
-        showToast(`📋 Copied command: ${rawCommand}`);
+        showToast(`Copied: ${rawCommand}`);
 
         setTimeout(() => {
           btn.classList.remove('copied');
           if (textSpan) textSpan.textContent = originalText;
-        }, 2200);
+        }, 2000);
       }
     });
   });
 }
 
-/**
- * Clipboard Copy Helper
- */
 async function copyToClipboard(text) {
   try {
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -157,7 +144,7 @@ async function copyToClipboard(text) {
 }
 
 /**
- * 4. Download Modal & Mirror Actions
+ * 4. Material 3 Dialog (Download Mirrors)
  */
 function initDownloadModal() {
   const modal = document.getElementById('downloadModal');
@@ -195,48 +182,45 @@ function initDownloadModal() {
 }
 
 /**
- * Trigger Dummy Download with realistic feedback for A705FN-ColorOS.zip
+ * Trigger Dummy Download for A705FN-ColorOS.zip
  */
 window.triggerDummyDownload = function(mirrorName) {
   const modal = document.getElementById('downloadModal');
   if (modal) modal.classList.remove('active');
   document.body.style.overflow = '';
 
-  showToast(`🔗 Connecting to ${mirrorName}...`);
+  showToast(`Connecting to ${mirrorName}...`);
 
   setTimeout(() => {
-    showToast(`⚡ Download started: A705FN-ColorOS.zip (3.24 GB)`);
+    showToast(`Downloading A705FN-ColorOS.zip (3.24 GB)`);
 
-    // Create a dummy download file prompt (release notes & quick flash instructions)
     try {
-      const dummyContent = `=====================================================
-ColorOS 16.1 for Samsung Galaxy A70 (a70q)
+      const dummyContent = `ColorOS 16.1 for Samsung Galaxy A70 (a70q)
 Package: A705FN-ColorOS.zip
-Based on OnePlus 13 Port
-Build: v16.1.0-alpha
-Telegram Support: https://t.me/a70chad
-MD5 / SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
-=====================================================
+Base: OnePlus 13 Port
+Telegram: https://t.me/a70chad
+SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
 
-FLASHING INSTRUCTIONS:
-1. Extract A705FN-ColorOS.zip on your PC
-2. Open the "Tools" folder
-3. Open CMD in that folder
-4. Flash system:
+FLASHING INSTRUCTIONS (Requires Python 3 on PC):
+1. Download A705FN-ColorOS.zip
+2. Extract the zip inside your PC
+3. Open Tools inside the folder
+4. Click on path in explorer and type "cmd"
+5. Run this command to flash system:
    python flash_system.py system.img fastboot.exe work
-5. Flash vendor:
+6. Run this command to flash vendor:
    fastboot flash vendor vendor.img
-6. In Recovery, flash BrBL Kernel with adb sideload:
+7. Flash BrBL Kernel with adb sideload:
    adb sideload BrBL-Kernel.zip
-7. Enter Recovery and Format Data
-8. Reboot System and enjoy ColorOS!
-=====================================================`;
+8. Enter Recovery: Tap Factory Reset, then Format data, and click Format data
+9. Reboot and enjoy ColorOS!
+`;
 
       const blob = new Blob([dummyContent], { type: 'text/plain' });
       const url = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `A705FN-ColorOS-Flashing-Readme.txt`;
+      a.download = `A705FN-ColorOS-Readme.txt`;
       document.body.appendChild(a);
       a.click();
       window.URL.revokeObjectURL(url);
@@ -244,11 +228,11 @@ FLASHING INSTRUCTIONS:
     } catch (err) {
       console.log('Dummy download notice', err);
     }
-  }, 1100);
+  }, 900);
 };
 
 /**
- * 5. Checksum Copy to Clipboard
+ * 5. Checksum Copy
  */
 function initChecksumCopy() {
   const copyBtn = document.getElementById('copyChecksumBtn');
@@ -262,23 +246,23 @@ function initChecksumCopy() {
     const success = await copyToClipboard(textToCopy);
     if (success) {
       if (copyText) copyText.textContent = 'Copied!';
-      showToast('📋 SHA-256 checksum copied to clipboard!');
+      showToast('SHA-256 checksum copied');
 
       setTimeout(() => {
         if (copyText) copyText.textContent = 'Copy';
-      }, 2500);
+      }, 2000);
     }
   });
 }
 
 /**
- * 6. FAQ Accordion Toggle
+ * 6. Material 3 FAQ Accordion
  */
 function initFaqAccordion() {
-  const items = document.querySelectorAll('.faq-item');
+  const items = document.querySelectorAll('.m3-faq-item');
 
   items.forEach(item => {
-    const btn = item.querySelector('.faq-question');
+    const btn = item.querySelector('.m3-faq-trigger');
     if (!btn) return;
 
     btn.addEventListener('click', () => {
@@ -294,7 +278,7 @@ function initFaqAccordion() {
 }
 
 /**
- * Helper: Toast Notification (Only used for downloads and copied commands)
+ * Material 3 Snackbar Helper (Only used for downloads & copied commands)
  */
 function showToast(message) {
   const container = document.getElementById('toastContainer');
@@ -302,10 +286,7 @@ function showToast(message) {
 
   const toast = document.createElement('div');
   toast.className = 'toast';
-  toast.innerHTML = `
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00f2fe" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
-    <span>${message}</span>
-  `;
+  toast.textContent = message;
 
   container.appendChild(toast);
 
@@ -315,6 +296,6 @@ function showToast(message) {
       if (toast.parentNode) {
         toast.parentNode.removeChild(toast);
       }
-    }, 300);
-  }, 3200);
+    }, 220);
+  }, 2800);
 }
