@@ -182,56 +182,6 @@ function initDownloadModal() {
 }
 
 /**
- * Trigger Dummy Download for A705FN-ColorOS.zip
- */
-window.triggerDummyDownload = function(mirrorName) {
-  const modal = document.getElementById('downloadModal');
-  if (modal) modal.classList.remove('active');
-  document.body.style.overflow = '';
-
-  showToast(`Connecting to ${mirrorName}...`);
-
-  setTimeout(() => {
-    showToast(`Downloading A705FN-ColorOS.zip (3.24 GB)`);
-
-    try {
-      const dummyContent = `ColorOS 16.1 for Samsung Galaxy A70 (a70q)
-Package: A705FN-ColorOS.zip
-Base: OnePlus 13 Port
-Telegram: https://t.me/a70chad
-SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
-
-FLASHING INSTRUCTIONS (Requires Python 3 on PC):
-1. Download A705FN-ColorOS.zip
-2. Extract the zip inside your PC
-3. Open Tools inside the folder
-4. Click on path in explorer and type "cmd"
-5. Run this command to flash system:
-   python flash_system.py system.img fastboot.exe work
-6. Run this command to flash vendor:
-   fastboot flash vendor vendor.img
-7. Flash BrBL Kernel with adb sideload:
-   adb sideload BrBL-Kernel.zip
-8. Enter Recovery: Tap Factory Reset, then Format data, and click Format data
-9. Reboot and enjoy ColorOS!
-`;
-
-      const blob = new Blob([dummyContent], { type: 'text/plain' });
-      const url = window.URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `A705FN-ColorOS-Readme.txt`;
-      document.body.appendChild(a);
-      a.click();
-      window.URL.revokeObjectURL(url);
-      document.body.removeChild(a);
-    } catch (err) {
-      console.log('Dummy download notice', err);
-    }
-  }, 900);
-};
-
-/**
  * 5. Checksum Copy
  */
 function initChecksumCopy() {
