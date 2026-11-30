@@ -1,93 +1,93 @@
 /* ==========================================================================
    ColorOS For The Galaxy A70 — Material Design 3 & LineageOS-Inspired Theme
    Clean Tonal Surfaces | Expressive Spinning Shape | Light & Dark Mode
-   ========================================================================== */
+   \========================================================================== */
 
 :root {
   /* Material 3 Dark Theme Tokens (Lineage Teal Seed #167c80) */
-  --md-surface: #0f1415;
-  --md-surface-dim: #0a0e0f;
-  --md-surface-container-lowest: #090d0e;
-  --md-surface-container-low: #171d1e;
-  --md-surface-container: #1b2122;
-  --md-surface-container-high: #252b2c;
-  --md-surface-container-highest: #303637;
+  \--md-surface: #0f1415;
+  \--md-surface-dim: #0a0e0f;
+  \--md-surface-container-lowest: #090d0e;
+  \--md-surface-container-low: #171d1e;
+  \--md-surface-container: #1b2122;
+  \--md-surface-container-high: #252b2c;
+  \--md-surface-container-highest: #303637;
 
-  --md-on-surface: #dee4e4;
-  --md-on-surface-variant: #bec8c9;
-  --md-outline: #899393;
-  --md-outline-variant: #3f4949;
+  \--md-on-surface: #dee4e4;
+  \--md-on-surface-variant: #bec8c9;
+  \--md-outline: #899393;
+  \--md-outline-variant: #3f4949;
 
-  --md-primary: #4fd8dd;
-  --md-on-primary: #003739;
-  --md-primary-container: #004f52;
-  --md-on-primary-container: #9cf0f3;
+  \--md-primary: #4fd8dd;
+  \--md-on-primary: #003739;
+  \--md-primary-container: #004f52;
+  \--md-on-primary-container: #9cf0f3;
 
-  --md-secondary-container: #324b4c;
-  --md-on-secondary-container: #cce8e8;
+  \--md-secondary-container: #324b4c;
+  \--md-on-secondary-container: #cce8e8;
 
-  --md-tertiary-container: #384360;
-  --md-on-tertiary-container: #dae2ff;
+  \--md-tertiary-container: #384360;
+  \--md-on-tertiary-container: #dae2ff;
 
-  --md-ok-bg: rgba(56, 142, 60, 0.2);
-  --md-ok-text: #81c784;
-  --md-wip-bg: rgba(255, 179, 0, 0.16);
-  --md-wip-text: #ffd54f;
+  \--md-ok-bg: rgba(56, 142, 60, 0.2);
+  \--md-ok-text: #81c784;
+  \--md-wip-bg: rgba(255, 179, 0, 0.16);
+  \--md-wip-text: #ffd54f;
 
-  --md-callout-bg: #262216;
-  --md-callout-border: #615226;
-  --md-callout-text: #ffe082;
+  \--md-callout-bg: #262216;
+  \--md-callout-border: #615226;
+  \--md-callout-text: #ffe082;
 
-  --md-scrim: rgba(0, 0, 0, 0.65);
+  \--md-scrim: rgba(0, 0, 0, 0.65);
 
-  --font-display: 'Outfit', sans-serif;
-  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  \--font-display: 'Outfit', sans-serif;
+  \--font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  \--font-mono: 'JetBrains Mono', monospace;
 
-  --radius-md: 16px;
-  --radius-lg: 24px;
-  --radius-xl: 28px;
-  --radius-pill: 9999px;
+  \--radius-md: 16px;
+  \--radius-lg: 24px;
+  \--radius-xl: 28px;
+  \--radius-pill: 9999px;
 
-  --transition: 0.22s cubic-bezier(0.2, 0, 0, 1);
+  \--transition: 0.22s cubic-bezier(0.2, 0, 0, 1);
 }
 
 /* Material 3 Light Mode Tokens */
 [data-theme="light"] {
-  --md-surface: #f5faf9;
-  --md-surface-dim: #d6dbda;
-  --md-surface-container-lowest: #ffffff;
-  --md-surface-container-low: #eff5f4;
-  --md-surface-container: #e9efee;
-  --md-surface-container-high: #e3e9e8;
-  --md-surface-container-highest: #dde4e3;
+  \--md-surface: #f5faf9;
+  \--md-surface-dim: #d6dbda;
+  \--md-surface-container-lowest: #ffffff;
+  \--md-surface-container-low: #eff5f4;
+  \--md-surface-container: #e9efee;
+  \--md-surface-container-high: #e3e9e8;
+  \--md-surface-container-highest: #dde4e3;
 
-  --md-on-surface: #171d1d;
-  --md-on-surface-variant: #3f4949;
-  --md-outline: #6f7979;
-  --md-outline-variant: #bec8c9;
+  \--md-on-surface: #171d1d;
+  \--md-on-surface-variant: #3f4949;
+  \--md-outline: #6f7979;
+  \--md-outline-variant: #bec8c9;
 
-  --md-primary: #167c80;
-  --md-on-primary: #ffffff;
-  --md-primary-container: #9cf0f3;
-  --md-on-primary-container: #002021;
+  \--md-primary: #167c80;
+  \--md-on-primary: #ffffff;
+  \--md-primary-container: #9cf0f3;
+  \--md-on-primary-container: #002021;
 
-  --md-secondary-container: #cce8e8;
-  --md-on-secondary-container: #051f20;
+  \--md-secondary-container: #cce8e8;
+  \--md-on-secondary-container: #051f20;
 
-  --md-tertiary-container: #dae2ff;
-  --md-on-tertiary-container: #131b37;
+  \--md-tertiary-container: #dae2ff;
+  \--md-on-tertiary-container: #131b37;
 
-  --md-ok-bg: #d7f3db;
-  --md-ok-text: #14532d;
-  --md-wip-bg: #fef3c7;
-  --md-wip-text: #92400e;
+  \--md-ok-bg: #d7f3db;
+  \--md-ok-text: #14532d;
+  \--md-wip-bg: #fef3c7;
+  \--md-wip-text: #92400e;
 
-  --md-callout-bg: #fff8e1;
-  --md-callout-border: #f59e0b;
-  --md-callout-text: #92400e;
+  \--md-callout-bg: #fff8e1;
+  \--md-callout-border: #f59e0b;
+  \--md-callout-text: #92400e;
 
-  --md-scrim: rgba(15, 20, 21, 0.45);
+  \--md-scrim: rgba(15, 20, 21, 0.45);
 }
 
 /* Invert pure-white logo.svg in light mode so it stays readable on light surfaces */
@@ -135,7 +135,7 @@ a:hover {
 
 /* ==========================================================================
    Material 3 Top App Bar
-   ========================================================================== */
+   \========================================================================== */
 
 .m3-top-bar {
   position: sticky;
@@ -251,7 +251,7 @@ a:hover {
 
 /* ==========================================================================
    Material 3 Pill Buttons
-   ========================================================================== */
+   \========================================================================== */
 
 .m3-btn {
   display: inline-flex;
@@ -321,7 +321,7 @@ a:hover {
 
 /* ==========================================================================
    Hero Section (LineageOS-Style + Spinning Material 3 Shape)
-   ========================================================================== */
+   \========================================================================== */
 
 .hero-section {
   padding: 64px 0 88px;
@@ -427,7 +427,7 @@ a:hover {
   position: relative;
   width: 390px;
   max-width: 100%;
-  /* Tall enough to fit the phone image (~531px at this width) plus the
+  /* Tall enough to fit the phone image (\~531px at this width) plus the
      replay pill below it, with real headroom either side — so nothing
      needs to be clipped or pushed toward the top bar, even mid-bounce. */
   height: 640px;
@@ -488,7 +488,7 @@ a:hover {
 }
 
 .bouncy-phone-img {
-  width: 245px;
+  width: 315px;
   max-width: 100%;
   height: auto;
   display: block;
@@ -567,7 +567,7 @@ a:hover {
 
 /* ==========================================================================
    Material 3 Sections & Cards
-   ========================================================================== */
+   \========================================================================== */
 
 .m3-section {
   padding: 80px 0;
@@ -673,7 +673,7 @@ a:hover {
 
 /* ==========================================================================
    Hardware Status Matrix
-   ========================================================================== */
+   \========================================================================== */
 
 .status-grid {
   display: grid;
@@ -725,7 +725,7 @@ a:hover {
 
 /* ==========================================================================
    Material 3 Download Banner
-   ========================================================================== */
+   \========================================================================== */
 
 .m3-banner-card {
   background-color: var(--md-surface-container);
@@ -787,7 +787,7 @@ a:hover {
   font-family: var(--font-mono);
   font-size: 0.78rem;
   color: var(--md-on-surface);
-  max-width: 340px;
+  max-width: 360px;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -795,7 +795,7 @@ a:hover {
 
 /* ==========================================================================
    Flashing Steps & Python Callout
-   ========================================================================== */
+   \========================================================================== */
 
 .m3-callout-card {
   max-width: 840px;
@@ -943,7 +943,7 @@ a:hover {
 
 /* ==========================================================================
    FAQ Accordion
-   ========================================================================== */
+   \========================================================================== */
 
 .m3-faq-list {
   max-width: 840px;
@@ -1010,7 +1010,7 @@ a:hover {
 
 /* ==========================================================================
    Footer
-   ========================================================================== */
+   \========================================================================== */
 
 .m3-footer {
   background-color: var(--md-surface-container-low);
@@ -1029,7 +1029,7 @@ a:hover {
   margin: 14px 0 20px;
   color: var(--md-on-surface-variant);
   font-size: 0.92rem;
-  max-width: 340px;
+  max-width: 360px;
 }
 
 .footer-social-row {
@@ -1061,7 +1061,7 @@ a:hover {
 
 /* ==========================================================================
    Material 3 Dialog (Modal)
-   ========================================================================== */
+   \========================================================================== */
 
 .m3-dialog-scrim {
   position: fixed;
@@ -1196,7 +1196,7 @@ a:hover {
 
 /* ==========================================================================
    Material 3 Snackbar
-   ========================================================================== */
+   \========================================================================== */
 
 .m3-snackbar-stack {
   position: fixed;
@@ -1240,7 +1240,7 @@ a:hover {
 
 /* ==========================================================================
    Responsive
-   ========================================================================== */
+   \========================================================================== */
 
 @media (max-width: 980px) {
   .hero-grid {
@@ -1315,6 +1315,13 @@ a:hover {
   }
 
   .bouncy-phone-img {
-    width: 340px;
+    width: 360px;
   }
+}
+
+.m3-mirror-row {
+ text-decoration: none;
+}
+.m3-mirror-row:hover {
+ text-decoration: none;
 }
